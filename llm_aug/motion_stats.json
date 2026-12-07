@@ -1,0 +1,3303 @@
+{
+ "source": "fitted WIMUSim D, training subjects only",
+ "subjects": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "effective_joints": [
+  "PELVIS",
+  "L_SHOULDER",
+  "L_ELBOW",
+  "L_HIP",
+  "L_KNEE"
+ ],
+ "activities": {
+  "walking": {
+   "label": 0,
+   "n_recordings": 10,
+   "n_subjects": 10,
+   "duration_s": 6381.6,
+   "seg_speed_med_dps": 142.6,
+   "seg_speed_p90_dps": 260.6,
+   "per_sensor_speed_med_dps": {
+    "LHD": 82.3,
+    "WST": 81.9,
+    "LCH": 70.2,
+    "LUA": 104.2,
+    "LLA": 151.7,
+    "LTH": 201.0,
+    "LSH": 307.2
+   },
+   "amplitude_deg": 8.49,
+   "amplitude_cv": 0.258,
+   "median_angle_deg": {
+    "PELVIS": 4.4,
+    "L_SHOULDER": 47.1,
+    "L_ELBOW": 30.9,
+    "L_HIP": 23.1,
+    "L_KNEE": 62.8
+   }
+  },
+  "sitting": {
+   "label": 1,
+   "n_recordings": 10,
+   "n_subjects": 10,
+   "duration_s": 6278.0,
+   "seg_speed_med_dps": 46.7,
+   "seg_speed_p90_dps": 101.8,
+   "per_sensor_speed_med_dps": {
+    "LHD": 39.8,
+    "WST": 34.2,
+    "LCH": 36.2,
+    "LUA": 60.5,
+    "LLA": 67.5,
+    "LTH": 41.8,
+    "LSH": 47.1
+   },
+   "amplitude_deg": 9.3,
+   "amplitude_cv": 0.476,
+   "median_angle_deg": {
+    "PELVIS": 6.5,
+    "L_SHOULDER": 50.3,
+    "L_ELBOW": 66.4,
+    "L_HIP": 60.2,
+    "L_KNEE": 73.8
+   }
+  },
+  "lying": {
+   "label": 2,
+   "n_recordings": 10,
+   "n_subjects": 10,
+   "duration_s": 6279.0,
+   "seg_speed_med_dps": 43.8,
+   "seg_speed_p90_dps": 94.1,
+   "per_sensor_speed_med_dps": {
+    "LHD": 41.0,
+    "WST": 32.9,
+    "LCH": 35.4,
+    "LUA": 52.3,
+    "LLA": 56.6,
+    "LTH": 40.9,
+    "LSH": 47.8
+   },
+   "amplitude_deg": 10.06,
+   "amplitude_cv": 0.394,
+   "median_angle_deg": {
+    "PELVIS": 12.3,
+    "L_SHOULDER": 46.6,
+    "L_ELBOW": 87.0,
+    "L_HIP": 36.7,
+    "L_KNEE": 47.0
+   }
+  },
+  "climbing_down": {
+   "label": 3,
+   "n_recordings": 12,
+   "n_subjects": 10,
+   "duration_s": 5018.8,
+   "seg_speed_med_dps": 163.2,
+   "seg_speed_p90_dps": 307.9,
+   "per_sensor_speed_med_dps": {
+    "LHD": 112.3,
+    "WST": 100.4,
+    "LCH": 89.9,
+    "LUA": 120.0,
+    "LLA": 172.2,
+    "LTH": 229.3,
+    "LSH": 318.2
+   },
+   "amplitude_deg": 11.88,
+   "amplitude_cv": 0.173,
+   "median_angle_deg": {
+    "PELVIS": 7.0,
+    "L_SHOULDER": 51.6,
+    "L_ELBOW": 37.7,
+    "L_HIP": 38.3,
+    "L_KNEE": 82.6
+   }
+  },
+  "running": {
+   "label": 4,
+   "n_recordings": 18,
+   "n_subjects": 10,
+   "duration_s": 5474.7,
+   "seg_speed_med_dps": 256.5,
+   "seg_speed_p90_dps": 471.3,
+   "per_sensor_speed_med_dps": {
+    "LHD": 201.4,
+    "WST": 192.9,
+    "LCH": 192.5,
+    "LUA": 221.9,
+    "LLA": 272.6,
+    "LTH": 338.6,
+    "LSH": 375.7
+   },
+   "amplitude_deg": 10.47,
+   "amplitude_cv": 0.231,
+   "median_angle_deg": {
+    "PELVIS": 7.5,
+    "L_SHOULDER": 44.9,
+    "L_ELBOW": 94.3,
+    "L_HIP": 26.1,
+    "L_KNEE": 55.0
+   }
+  },
+  "standing": {
+   "label": 5,
+   "n_recordings": 11,
+   "n_subjects": 10,
+   "duration_s": 5974.6,
+   "seg_speed_med_dps": 43.1,
+   "seg_speed_p90_dps": 92.2,
+   "per_sensor_speed_med_dps": {
+    "LHD": 42.1,
+    "WST": 30.6,
+    "LCH": 33.3,
+    "LUA": 48.4,
+    "LLA": 60.5,
+    "LTH": 38.4,
+    "LSH": 48.2
+   },
+   "amplitude_deg": 7.33,
+   "amplitude_cv": 0.621,
+   "median_angle_deg": {
+    "PELVIS": 4.6,
+    "L_SHOULDER": 52.5,
+    "L_ELBOW": 30.9,
+    "L_HIP": 12.5,
+    "L_KNEE": 12.4
+   }
+  },
+  "climbing_up": {
+   "label": 6,
+   "n_recordings": 12,
+   "n_subjects": 10,
+   "duration_s": 5697.8,
+   "seg_speed_med_dps": 164.8,
+   "seg_speed_p90_dps": 314.6,
+   "per_sensor_speed_med_dps": {
+    "LHD": 131.5,
+    "WST": 101.0,
+    "LCH": 103.1,
+    "LUA": 142.5,
+    "LLA": 195.7,
+    "LTH": 201.2,
+    "LSH": 278.8
+   },
+   "amplitude_deg": 13.92,
+   "amplitude_cv": 0.146,
+   "median_angle_deg": {
+    "PELVIS": 9.2,
+    "L_SHOULDER": 45.5,
+    "L_ELBOW": 44.7,
+    "L_HIP": 31.9,
+    "L_KNEE": 48.6
+   }
+  },
+  "jumping": {
+   "label": 7,
+   "n_recordings": 10,
+   "n_subjects": 10,
+   "duration_s": 950.5,
+   "seg_speed_med_dps": 228.5,
+   "seg_speed_p90_dps": 450.7,
+   "per_sensor_speed_med_dps": {
+    "LHD": 163.2,
+    "WST": 170.0,
+    "LCH": 185.0,
+    "LUA": 207.6,
+    "LLA": 241.4,
+    "LTH": 272.9,
+    "LSH": 359.2
+   },
+   "amplitude_deg": 8.89,
+   "amplitude_cv": 0.265,
+   "median_angle_deg": {
+    "PELVIS": 5.9,
+    "L_SHOULDER": 51.8,
+    "L_ELBOW": 42.0,
+    "L_HIP": 12.9,
+    "L_KNEE": 19.3
+   }
+  }
+ },
+ "recordings": [
+  {
+   "subject": 1,
+   "file": "realworld_p001_climbingdown_1_wimusim_params.pkl",
+   "label": 3,
+   "n_frames": 14659,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 150.34274291992188,
+   "seg_speed_p90_dps": 278.57574179513125,
+   "per_sensor_speed_med_dps": {
+    "LHD": 109.39326477050781,
+    "WST": 102.50762939453125,
+    "LCH": 95.8591079711914,
+    "LUA": 120.6369400024414,
+    "LLA": 162.98524475097656,
+    "LTH": 177.277587890625,
+    "LSH": 283.7394104003906
+   },
+   "amplitude_deg": 14.75420322418213,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 6.683050155639648,
+    "L_SHOULDER": 10.126331329345703,
+    "L_ELBOW": 20.956453323364258,
+    "L_HIP": 9.305371284484863,
+    "L_KNEE": 26.699810028076172
+   },
+   "median_angle_deg": {
+    "PELVIS": 6.297643184661865,
+    "L_SHOULDER": 51.087181091308594,
+    "L_ELBOW": 30.95482635498047,
+    "L_HIP": 32.447479248046875,
+    "L_KNEE": 63.97245788574219
+   }
+  },
+  {
+   "subject": 1,
+   "file": "realworld_p001_climbingup_1_wimusim_params.pkl",
+   "label": 6,
+   "n_frames": 10167,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 117.31349182128906,
+   "seg_speed_p90_dps": 218.22805295671736,
+   "per_sensor_speed_med_dps": {
+    "LHD": 113.30043029785156,
+    "WST": 72.0389175415039,
+    "LCH": 74.36305236816406,
+    "LUA": 105.73517608642578,
+    "LLA": 137.86048889160156,
+    "LTH": 128.15301513671875,
+    "LSH": 189.74342346191406
+   },
+   "amplitude_deg": 10.838115692138672,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 4.404820919036865,
+    "L_SHOULDER": 6.9767985343933105,
+    "L_ELBOW": 10.47700023651123,
+    "L_HIP": 9.819498062133789,
+    "L_KNEE": 22.512460708618164
+   },
+   "median_angle_deg": {
+    "PELVIS": 7.606317520141602,
+    "L_SHOULDER": 46.56332015991211,
+    "L_ELBOW": 28.70840072631836,
+    "L_HIP": 25.94677734375,
+    "L_KNEE": 41.44548034667969
+   }
+  },
+  {
+   "subject": 1,
+   "file": "realworld_p001_jumping_1_wimusim_params.pkl",
+   "label": 7,
+   "n_frames": 2521,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 165.73245239257812,
+   "seg_speed_p90_dps": 395.9322664533342,
+   "per_sensor_speed_med_dps": {
+    "LHD": 119.79293060302734,
+    "WST": 101.27687072753906,
+    "LCH": 121.28929138183594,
+    "LUA": 162.99818420410156,
+    "LLA": 170.4767303466797,
+    "LTH": 181.02053833007812,
+    "LSH": 303.2727355957031
+   },
+   "amplitude_deg": 11.581343460083009,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.961336135864258,
+    "L_SHOULDER": 6.720464706420898,
+    "L_ELBOW": 32.51986312866211,
+    "L_HIP": 4.800910949707031,
+    "L_KNEE": 10.904142379760742
+   },
+   "median_angle_deg": {
+    "PELVIS": 5.911751747131348,
+    "L_SHOULDER": 53.43379211425781,
+    "L_ELBOW": 40.11905288696289,
+    "L_HIP": 10.006793022155762,
+    "L_KNEE": 20.60165023803711
+   }
+  },
+  {
+   "subject": 1,
+   "file": "realworld_p001_lying_1_wimusim_params.pkl",
+   "label": 2,
+   "n_frames": 18633,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 41.632545471191406,
+   "seg_speed_p90_dps": 97.99150913783488,
+   "per_sensor_speed_med_dps": {
+    "LHD": 37.870845794677734,
+    "WST": 35.250484466552734,
+    "LCH": 40.04077911376953,
+    "LUA": 55.368534088134766,
+    "LLA": 53.208038330078125,
+    "LTH": 33.085758209228516,
+    "LSH": 36.6033821105957
+   },
+   "amplitude_deg": 5.326941633224488,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.8268277645111084,
+    "L_SHOULDER": 5.363271713256836,
+    "L_ELBOW": 6.7056965827941895,
+    "L_HIP": 4.825587749481201,
+    "L_KNEE": 5.913324356079102
+   },
+   "median_angle_deg": {
+    "PELVIS": 5.671202182769775,
+    "L_SHOULDER": 46.86517333984375,
+    "L_ELBOW": 97.64637756347656,
+    "L_HIP": 39.80537033081055,
+    "L_KNEE": 15.028435707092285
+   }
+  },
+  {
+   "subject": 1,
+   "file": "realworld_p001_running_1_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 18120,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 231.564697265625,
+   "seg_speed_p90_dps": 415.5307312011719,
+   "per_sensor_speed_med_dps": {
+    "LHD": 163.0846405029297,
+    "WST": 144.1884002685547,
+    "LCH": 177.0448760986328,
+    "LUA": 235.08995056152344,
+    "LLA": 267.7352294921875,
+    "LTH": 256.5842590332031,
+    "LSH": 377.2254638671875
+   },
+   "amplitude_deg": 8.446673440933228,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.9218943119049072,
+    "L_SHOULDER": 7.241438865661621,
+    "L_ELBOW": 7.349999904632568,
+    "L_HIP": 5.707943439483643,
+    "L_KNEE": 19.0120906829834
+   },
+   "median_angle_deg": {
+    "PELVIS": 7.31743049621582,
+    "L_SHOULDER": 46.544952392578125,
+    "L_ELBOW": 102.71717834472656,
+    "L_HIP": 25.563152313232422,
+    "L_KNEE": 43.73421096801758
+   }
+  },
+  {
+   "subject": 1,
+   "file": "realworld_p001_sitting_1_wimusim_params.pkl",
+   "label": 1,
+   "n_frames": 18918,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 55.999874114990234,
+   "seg_speed_p90_dps": 122.25291944231307,
+   "per_sensor_speed_med_dps": {
+    "LHD": 46.2910270690918,
+    "WST": 37.1951904296875,
+    "LCH": 42.165897369384766,
+    "LUA": 79.42927551269531,
+    "LLA": 89.91281127929688,
+    "LTH": 41.61093521118164,
+    "LSH": 55.393985748291016
+   },
+   "amplitude_deg": 10.765375137329102,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.9117984771728516,
+    "L_SHOULDER": 10.333443641662598,
+    "L_ELBOW": 24.84050750732422,
+    "L_HIP": 6.839510917663574,
+    "L_KNEE": 8.901615142822266
+   },
+   "median_angle_deg": {
+    "PELVIS": 8.070226669311523,
+    "L_SHOULDER": 51.803470611572266,
+    "L_ELBOW": 82.70027160644531,
+    "L_HIP": 58.71934127807617,
+    "L_KNEE": 74.9366455078125
+   }
+  },
+  {
+   "subject": 1,
+   "file": "realworld_p001_standing_1_wimusim_params.pkl",
+   "label": 5,
+   "n_frames": 6446,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 44.95222091674805,
+   "seg_speed_p90_dps": 92.9438610621861,
+   "per_sensor_speed_med_dps": {
+    "LHD": 43.1566276550293,
+    "WST": 31.871177673339844,
+    "LCH": 35.290428161621094,
+    "LUA": 54.00308609008789,
+    "LLA": 77.93405151367188,
+    "LTH": 28.928335189819336,
+    "LSH": 43.48185348510742
+   },
+   "amplitude_deg": 11.069373226165771,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.356712818145752,
+    "L_SHOULDER": 7.372058868408203,
+    "L_ELBOW": 34.5767822265625,
+    "L_HIP": 4.801191329956055,
+    "L_KNEE": 6.240120887756348
+   },
+   "median_angle_deg": {
+    "PELVIS": 10.33595085144043,
+    "L_SHOULDER": 52.46692657470703,
+    "L_ELBOW": 44.716575622558594,
+    "L_HIP": 12.103796005249023,
+    "L_KNEE": 10.981948852539062
+   }
+  },
+  {
+   "subject": 1,
+   "file": "realworld_p001_standing_2_wimusim_params.pkl",
+   "label": 5,
+   "n_frames": 12012,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 38.26005935668945,
+   "seg_speed_p90_dps": 81.80521774291992,
+   "per_sensor_speed_med_dps": {
+    "LHD": 41.356224060058594,
+    "WST": 29.243179321289062,
+    "LCH": 31.44843292236328,
+    "LUA": 46.56413650512695,
+    "LLA": 56.8004264831543,
+    "LTH": 24.296113967895508,
+    "LSH": 38.11188507080078
+   },
+   "amplitude_deg": 13.020183992385864,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.9516427516937256,
+    "L_SHOULDER": 10.885892868041992,
+    "L_ELBOW": 38.26545333862305,
+    "L_HIP": 4.4838972091674805,
+    "L_KNEE": 7.514033794403076
+   },
+   "median_angle_deg": {
+    "PELVIS": 11.568807601928711,
+    "L_SHOULDER": 52.12657165527344,
+    "L_ELBOW": 45.188331604003906,
+    "L_HIP": 10.794258117675781,
+    "L_KNEE": 10.472177505493164
+   }
+  },
+  {
+   "subject": 1,
+   "file": "realworld_p001_walking_1_wimusim_params.pkl",
+   "label": 0,
+   "n_frames": 18947,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 118.26271057128906,
+   "seg_speed_p90_dps": 218.94998822893416,
+   "per_sensor_speed_med_dps": {
+    "LHD": 80.23670959472656,
+    "WST": 67.64628601074219,
+    "LCH": 66.46440124511719,
+    "LUA": 104.21842956542969,
+    "LLA": 150.482177734375,
+    "LTH": 144.22506713867188,
+    "LSH": 214.56588745117188
+   },
+   "amplitude_deg": 12.746752405166626,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.5840823650360107,
+    "L_SHOULDER": 6.255971431732178,
+    "L_ELBOW": 19.31597900390625,
+    "L_HIP": 10.034577369689941,
+    "L_KNEE": 24.54315185546875
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.205733299255371,
+    "L_SHOULDER": 50.19974136352539,
+    "L_ELBOW": 20.638242721557617,
+    "L_HIP": 22.36405372619629,
+    "L_KNEE": 48.34159851074219
+   }
+  },
+  {
+   "subject": 2,
+   "file": "realworld_p002_climbingdown_1_wimusim_params.pkl",
+   "label": 3,
+   "n_frames": 14559,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 197.94126892089844,
+   "seg_speed_p90_dps": 358.0928056989398,
+   "per_sensor_speed_med_dps": {
+    "LHD": 121.709716796875,
+    "WST": 126.00456237792969,
+    "LCH": 105.7518310546875,
+    "LUA": 137.88095092773438,
+    "LLA": 195.67184448242188,
+    "LTH": 297.8294982910156,
+    "LSH": 400.74053955078125
+   },
+   "amplitude_deg": 11.412041091918946,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 6.062093734741211,
+    "L_SHOULDER": 10.340689659118652,
+    "L_ELBOW": 14.325443267822266,
+    "L_HIP": 10.442251205444336,
+    "L_KNEE": 15.889727592468262
+   },
+   "median_angle_deg": {
+    "PELVIS": 7.109638214111328,
+    "L_SHOULDER": 52.600868225097656,
+    "L_ELBOW": 41.51300811767578,
+    "L_HIP": 37.22296905517578,
+    "L_KNEE": 85.57228088378906
+   }
+  },
+  {
+   "subject": 2,
+   "file": "realworld_p002_climbingup_1_wimusim_params.pkl",
+   "label": 6,
+   "n_frames": 15045,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 231.20632934570312,
+   "seg_speed_p90_dps": 446.2140699114119,
+   "per_sensor_speed_med_dps": {
+    "LHD": 162.25942993164062,
+    "WST": 131.77716064453125,
+    "LCH": 139.84713745117188,
+    "LUA": 200.56166076660156,
+    "LLA": 395.2013244628906,
+    "LTH": 258.8318176269531,
+    "LSH": 329.9658203125
+   },
+   "amplitude_deg": 12.88420467376709,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 10.835190773010254,
+    "L_SHOULDER": 12.008599281311035,
+    "L_ELBOW": 16.086668014526367,
+    "L_HIP": 14.227388381958008,
+    "L_KNEE": 11.263176918029785
+   },
+   "median_angle_deg": {
+    "PELVIS": 12.171669006347656,
+    "L_SHOULDER": 46.46258544921875,
+    "L_ELBOW": 47.540382385253906,
+    "L_HIP": 28.986248016357422,
+    "L_KNEE": 56.184051513671875
+   }
+  },
+  {
+   "subject": 2,
+   "file": "realworld_p002_jumping_1_wimusim_params.pkl",
+   "label": 7,
+   "n_frames": 2825,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 298.6788635253906,
+   "seg_speed_p90_dps": 555.4571585518977,
+   "per_sensor_speed_med_dps": {
+    "LHD": 210.4044189453125,
+    "WST": 187.52976989746094,
+    "LCH": 185.38668823242188,
+    "LUA": 332.59063720703125,
+    "LLA": 442.3148498535156,
+    "LTH": 315.45166015625,
+    "LSH": 417.0738220214844
+   },
+   "amplitude_deg": 6.375030612945556,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.2259421348571777,
+    "L_SHOULDER": 7.013471603393555,
+    "L_ELBOW": 10.3608980178833,
+    "L_HIP": 4.6838250160217285,
+    "L_KNEE": 6.5910162925720215
+   },
+   "median_angle_deg": {
+    "PELVIS": 5.668789386749268,
+    "L_SHOULDER": 54.487937927246094,
+    "L_ELBOW": 43.832847595214844,
+    "L_HIP": 10.70344066619873,
+    "L_KNEE": 14.712860107421875
+   }
+  },
+  {
+   "subject": 2,
+   "file": "realworld_p002_lying_1_wimusim_params.pkl",
+   "label": 2,
+   "n_frames": 18579,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 39.216209411621094,
+   "seg_speed_p90_dps": 79.95289273943219,
+   "per_sensor_speed_med_dps": {
+    "LHD": 42.631103515625,
+    "WST": 30.284528732299805,
+    "LCH": 30.58541488647461,
+    "LUA": 46.18437957763672,
+    "LLA": 47.38145065307617,
+    "LTH": 34.25730514526367,
+    "LSH": 43.18925857543945
+   },
+   "amplitude_deg": 6.122242069244384,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 4.639585018157959,
+    "L_SHOULDER": 4.8991265296936035,
+    "L_ELBOW": 8.269715309143066,
+    "L_HIP": 5.620149612426758,
+    "L_KNEE": 7.182633876800537
+   },
+   "median_angle_deg": {
+    "PELVIS": 18.441638946533203,
+    "L_SHOULDER": 49.91835403442383,
+    "L_ELBOW": 40.556663513183594,
+    "L_HIP": 14.034171104431152,
+    "L_KNEE": 16.833932876586914
+   }
+  },
+  {
+   "subject": 2,
+   "file": "realworld_p002_running_1_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 4866,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 250.5167236328125,
+   "seg_speed_p90_dps": 435.3463038853237,
+   "per_sensor_speed_med_dps": {
+    "LHD": 240.76995849609375,
+    "WST": 174.76934814453125,
+    "LCH": 236.23867797851562,
+    "LUA": 237.12924194335938,
+    "LLA": 274.2379455566406,
+    "LTH": 296.8890686035156,
+    "LSH": 293.5828857421875
+   },
+   "amplitude_deg": 7.363628768920899,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.8007545471191406,
+    "L_SHOULDER": 7.408563613891602,
+    "L_ELBOW": 11.561812400817871,
+    "L_HIP": 5.965709686279297,
+    "L_KNEE": 9.081303596496582
+   },
+   "median_angle_deg": {
+    "PELVIS": 6.522589683532715,
+    "L_SHOULDER": 50.06953048706055,
+    "L_ELBOW": 107.95277404785156,
+    "L_HIP": 23.660646438598633,
+    "L_KNEE": 52.67131042480469
+   }
+  },
+  {
+   "subject": 2,
+   "file": "realworld_p002_sitting_1_wimusim_params.pkl",
+   "label": 1,
+   "n_frames": 18504,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 34.7792854309082,
+   "seg_speed_p90_dps": 72.59646759033203,
+   "per_sensor_speed_med_dps": {
+    "LHD": 26.16664695739746,
+    "WST": 27.607603073120117,
+    "LCH": 29.02557373046875,
+    "LUA": 35.050079345703125,
+    "LLA": 44.09318161010742,
+    "LTH": 37.100372314453125,
+    "LSH": 44.41154861450195
+   },
+   "amplitude_deg": 7.1975281715393065,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.182666778564453,
+    "L_SHOULDER": 5.535889148712158,
+    "L_ELBOW": 8.80453872680664,
+    "L_HIP": 7.369836807250977,
+    "L_KNEE": 12.094709396362305
+   },
+   "median_angle_deg": {
+    "PELVIS": 10.650585174560547,
+    "L_SHOULDER": 45.99900817871094,
+    "L_ELBOW": 80.1207504272461,
+    "L_HIP": 84.06193542480469,
+    "L_KNEE": 106.90130615234375
+   }
+  },
+  {
+   "subject": 2,
+   "file": "realworld_p002_standing_1_wimusim_params.pkl",
+   "label": 5,
+   "n_frames": 18430,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 41.04261016845703,
+   "seg_speed_p90_dps": 88.4023428780692,
+   "per_sensor_speed_med_dps": {
+    "LHD": 37.90802764892578,
+    "WST": 29.81569480895996,
+    "LCH": 31.738285064697266,
+    "LUA": 49.58272171020508,
+    "LLA": 62.987056732177734,
+    "LTH": 33.234458923339844,
+    "LSH": 42.03203201293945
+   },
+   "amplitude_deg": 4.097278046607971,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 1.2513874769210815,
+    "L_SHOULDER": 3.2473392486572266,
+    "L_ELBOW": 11.973634719848633,
+    "L_HIP": 1.6983914375305176,
+    "L_KNEE": 2.3156373500823975
+   },
+   "median_angle_deg": {
+    "PELVIS": 1.8895139694213867,
+    "L_SHOULDER": 55.20195007324219,
+    "L_ELBOW": 30.74365234375,
+    "L_HIP": 8.791427612304688,
+    "L_KNEE": 12.469483375549316
+   }
+  },
+  {
+   "subject": 2,
+   "file": "realworld_p002_walking_1_wimusim_params.pkl",
+   "label": 0,
+   "n_frames": 18365,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 178.84555053710938,
+   "seg_speed_p90_dps": 314.0144753592355,
+   "per_sensor_speed_med_dps": {
+    "LHD": 78.11912536621094,
+    "WST": 105.06675720214844,
+    "LCH": 84.14102172851562,
+    "LUA": 138.28660583496094,
+    "LLA": 205.400390625,
+    "LTH": 254.7655792236328,
+    "LSH": 386.13934326171875
+   },
+   "amplitude_deg": 8.891928243637086,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.513781785964966,
+    "L_SHOULDER": 6.147871494293213,
+    "L_ELBOW": 17.489994049072266,
+    "L_HIP": 6.845900535583496,
+    "L_KNEE": 11.462093353271484
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.487839221954346,
+    "L_SHOULDER": 46.00746154785156,
+    "L_ELBOW": 32.187129974365234,
+    "L_HIP": 24.361040115356445,
+    "L_KNEE": 58.39875793457031
+   }
+  },
+  {
+   "subject": 3,
+   "file": "realworld_p003_climbingdown_1_wimusim_params.pkl",
+   "label": 3,
+   "n_frames": 16583,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 163.08132934570312,
+   "seg_speed_p90_dps": 313.47306147984096,
+   "per_sensor_speed_med_dps": {
+    "LHD": 93.47772979736328,
+    "WST": 100.26664733886719,
+    "LCH": 81.59489440917969,
+    "LUA": 121.09744262695312,
+    "LLA": 164.9920196533203,
+    "LTH": 229.94342041015625,
+    "LSH": 350.19720458984375
+   },
+   "amplitude_deg": 11.515807151794434,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 6.9366912841796875,
+    "L_SHOULDER": 9.975394248962402,
+    "L_ELBOW": 20.473501205444336,
+    "L_HIP": 8.73364543914795,
+    "L_KNEE": 11.459803581237793
+   },
+   "median_angle_deg": {
+    "PELVIS": 7.375792980194092,
+    "L_SHOULDER": 37.28977584838867,
+    "L_ELBOW": 33.30034637451172,
+    "L_HIP": 36.44248580932617,
+    "L_KNEE": 69.37788391113281
+   }
+  },
+  {
+   "subject": 3,
+   "file": "realworld_p003_climbingup_1_wimusim_params.pkl",
+   "label": 6,
+   "n_frames": 17671,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 162.18251037597656,
+   "seg_speed_p90_dps": 308.9189899989537,
+   "per_sensor_speed_med_dps": {
+    "LHD": 97.32512664794922,
+    "WST": 93.72235107421875,
+    "LCH": 84.8289566040039,
+    "LUA": 114.8138427734375,
+    "LLA": 143.91693115234375,
+    "LTH": 243.60089111328125,
+    "LSH": 357.069580078125
+   },
+   "amplitude_deg": 12.693054485321046,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 6.25902795791626,
+    "L_SHOULDER": 10.46418571472168,
+    "L_ELBOW": 19.782060623168945,
+    "L_HIP": 13.906966209411621,
+    "L_KNEE": 13.053031921386719
+   },
+   "median_angle_deg": {
+    "PELVIS": 8.8073091506958,
+    "L_SHOULDER": 35.196842193603516,
+    "L_ELBOW": 33.97393798828125,
+    "L_HIP": 30.712207794189453,
+    "L_KNEE": 62.98153305053711
+   }
+  },
+  {
+   "subject": 3,
+   "file": "realworld_p003_jumping_1_wimusim_params.pkl",
+   "label": 7,
+   "n_frames": 3073,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 155.86856079101562,
+   "seg_speed_p90_dps": 285.3085189819336,
+   "per_sensor_speed_med_dps": {
+    "LHD": 126.18057250976562,
+    "WST": 124.95454406738281,
+    "LCH": 123.14270782470703,
+    "LUA": 117.17657470703125,
+    "LLA": 128.74267578125,
+    "LTH": 202.1263885498047,
+    "LSH": 268.7564392089844
+   },
+   "amplitude_deg": 4.834911966323853,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.7550172805786133,
+    "L_SHOULDER": 3.858814239501953,
+    "L_ELBOW": 7.838364601135254,
+    "L_HIP": 3.3441784381866455,
+    "L_KNEE": 6.378185272216797
+   },
+   "median_angle_deg": {
+    "PELVIS": 5.498055458068848,
+    "L_SHOULDER": 45.42399597167969,
+    "L_ELBOW": 31.23571014404297,
+    "L_HIP": 10.962504386901855,
+    "L_KNEE": 13.973721504211426
+   }
+  },
+  {
+   "subject": 3,
+   "file": "realworld_p003_lying_1_wimusim_params.pkl",
+   "label": 2,
+   "n_frames": 18649,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 38.651405334472656,
+   "seg_speed_p90_dps": 78.88109452383858,
+   "per_sensor_speed_med_dps": {
+    "LHD": 32.222869873046875,
+    "WST": 25.732315063476562,
+    "LCH": 26.646812438964844,
+    "LUA": 40.97977828979492,
+    "LLA": 52.46810531616211,
+    "LTH": 42.165897369384766,
+    "LSH": 50.344078063964844
+   },
+   "amplitude_deg": 14.879623985290527,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 6.300350666046143,
+    "L_SHOULDER": 6.390448093414307,
+    "L_ELBOW": 9.331391334533691,
+    "L_HIP": 10.08847713470459,
+    "L_KNEE": 42.287452697753906
+   },
+   "median_angle_deg": {
+    "PELVIS": 13.086328506469727,
+    "L_SHOULDER": 11.326415061950684,
+    "L_ELBOW": 48.09370040893555,
+    "L_HIP": 33.64338302612305,
+    "L_KNEE": 47.73357391357422
+   }
+  },
+  {
+   "subject": 3,
+   "file": "realworld_p003_running_1_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 6919,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 249.74612426757812,
+   "seg_speed_p90_dps": 440.1481257847377,
+   "per_sensor_speed_med_dps": {
+    "LHD": 180.82191467285156,
+    "WST": 171.4310302734375,
+    "LCH": 171.47213745117188,
+    "LUA": 172.30029296875,
+    "LLA": 206.49386596679688,
+    "LTH": 388.1150207519531,
+    "LSH": 457.58868408203125
+   },
+   "amplitude_deg": 12.221748733520508,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 5.952456474304199,
+    "L_SHOULDER": 9.02227783203125,
+    "L_ELBOW": 15.722214698791504,
+    "L_HIP": 12.817634582519531,
+    "L_KNEE": 17.594160079956055
+   },
+   "median_angle_deg": {
+    "PELVIS": 9.845352172851562,
+    "L_SHOULDER": 37.84684753417969,
+    "L_ELBOW": 76.45362854003906,
+    "L_HIP": 22.788131713867188,
+    "L_KNEE": 51.1317138671875
+   }
+  },
+  {
+   "subject": 3,
+   "file": "realworld_p003_running_2_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 11221,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 236.8522491455078,
+   "seg_speed_p90_dps": 425.49763227190294,
+   "per_sensor_speed_med_dps": {
+    "LHD": 199.3066864013672,
+    "WST": 168.55613708496094,
+    "LCH": 168.55197143554688,
+    "LUA": 172.3575439453125,
+    "LLA": 214.14332580566406,
+    "LTH": 330.9532165527344,
+    "LSH": 404.0968017578125
+   },
+   "amplitude_deg": 11.467918586730956,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 4.106686592102051,
+    "L_SHOULDER": 10.868788719177246,
+    "L_ELBOW": 13.833208084106445,
+    "L_HIP": 8.709847450256348,
+    "L_KNEE": 19.821062088012695
+   },
+   "median_angle_deg": {
+    "PELVIS": 8.019225120544434,
+    "L_SHOULDER": 39.577518463134766,
+    "L_ELBOW": 74.26263427734375,
+    "L_HIP": 23.031064987182617,
+    "L_KNEE": 46.09012222290039
+   }
+  },
+  {
+   "subject": 3,
+   "file": "realworld_p003_sitting_1_wimusim_params.pkl",
+   "label": 1,
+   "n_frames": 18624,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 37.2668342590332,
+   "seg_speed_p90_dps": 82.51708766392298,
+   "per_sensor_speed_med_dps": {
+    "LHD": 29.649852752685547,
+    "WST": 27.53095245361328,
+    "LCH": 28.437150955200195,
+    "LUA": 43.05857849121094,
+    "LLA": 51.24551773071289,
+    "LTH": 42.631103515625,
+    "LSH": 38.31466293334961
+   },
+   "amplitude_deg": 4.637830519676209,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.351302146911621,
+    "L_SHOULDER": 1.8651624917984009,
+    "L_ELBOW": 8.6353120803833,
+    "L_HIP": 2.1746456623077393,
+    "L_KNEE": 8.16273021697998
+   },
+   "median_angle_deg": {
+    "PELVIS": 8.229555130004883,
+    "L_SHOULDER": 36.215797424316406,
+    "L_ELBOW": 70.20751953125,
+    "L_HIP": 65.26994323730469,
+    "L_KNEE": 70.021240234375
+   }
+  },
+  {
+   "subject": 3,
+   "file": "realworld_p003_standing_1_wimusim_params.pkl",
+   "label": 5,
+   "n_frames": 18148,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 56.77640914916992,
+   "seg_speed_p90_dps": 120.94136069161551,
+   "per_sensor_speed_med_dps": {
+    "LHD": 59.584678649902344,
+    "WST": 35.76628112792969,
+    "LCH": 43.96519088745117,
+    "LUA": 71.84797668457031,
+    "LLA": 90.42066955566406,
+    "LTH": 42.9275016784668,
+    "LSH": 52.92262268066406
+   },
+   "amplitude_deg": 6.110608077049255,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 1.9719794988632202,
+    "L_SHOULDER": 5.637613773345947,
+    "L_ELBOW": 13.785710334777832,
+    "L_HIP": 3.2808890342712402,
+    "L_KNEE": 5.876847743988037
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.90655517578125,
+    "L_SHOULDER": 43.62531280517578,
+    "L_ELBOW": 37.749549865722656,
+    "L_HIP": 14.686342239379883,
+    "L_KNEE": 14.199930191040039
+   }
+  },
+  {
+   "subject": 3,
+   "file": "realworld_p003_walking_1_wimusim_params.pkl",
+   "label": 0,
+   "n_frames": 20412,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 134.1294708251953,
+   "seg_speed_p90_dps": 243.07583509172713,
+   "per_sensor_speed_med_dps": {
+    "LHD": 70.3117904663086,
+    "WST": 73.70648956298828,
+    "LCH": 62.8078498840332,
+    "LUA": 96.16728210449219,
+    "LLA": 136.89883422851562,
+    "LTH": 195.4321746826172,
+    "LSH": 303.5819091796875
+   },
+   "amplitude_deg": 7.431951808929443,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.392118453979492,
+    "L_SHOULDER": 4.857666492462158,
+    "L_ELBOW": 9.9152193069458,
+    "L_HIP": 6.370649337768555,
+    "L_KNEE": 13.624105453491211
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.584871292114258,
+    "L_SHOULDER": 35.057212829589844,
+    "L_ELBOW": 32.531402587890625,
+    "L_HIP": 29.950756072998047,
+    "L_KNEE": 65.2218246459961
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_climbingdown_1_wimusim_params.pkl",
+   "label": 3,
+   "n_frames": 7110,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 127.33841705322266,
+   "seg_speed_p90_dps": 249.23391156877784,
+   "per_sensor_speed_med_dps": {
+    "LHD": 86.77892303466797,
+    "WST": 79.73025512695312,
+    "LCH": 70.90045166015625,
+    "LUA": 94.69822692871094,
+    "LLA": 124.86148071289062,
+    "LTH": 187.3116912841797,
+    "LSH": 247.08792114257812
+   },
+   "amplitude_deg": 12.34134931564331,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 7.876627445220947,
+    "L_SHOULDER": 10.073604583740234,
+    "L_ELBOW": 22.606536865234375,
+    "L_HIP": 10.290937423706055,
+    "L_KNEE": 10.859040260314941
+   },
+   "median_angle_deg": {
+    "PELVIS": 8.810598373413086,
+    "L_SHOULDER": 54.067630767822266,
+    "L_ELBOW": 42.205387115478516,
+    "L_HIP": 40.48582458496094,
+    "L_KNEE": 78.30264282226562
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_climbingdown_2_wimusim_params.pkl",
+   "label": 3,
+   "n_frames": 6650,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 141.84402465820312,
+   "seg_speed_p90_dps": 261.107133265904,
+   "per_sensor_speed_med_dps": {
+    "LHD": 110.73431396484375,
+    "WST": 88.17219543457031,
+    "LCH": 84.31666564941406,
+    "LUA": 112.31991577148438,
+    "LLA": 136.6257781982422,
+    "LTH": 209.70814514160156,
+    "LSH": 251.03121948242188
+   },
+   "amplitude_deg": 11.240675830841065,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 7.520675182342529,
+    "L_SHOULDER": 8.65637493133545,
+    "L_ELBOW": 19.03101348876953,
+    "L_HIP": 11.510905265808105,
+    "L_KNEE": 9.484410285949707
+   },
+   "median_angle_deg": {
+    "PELVIS": 7.0987958908081055,
+    "L_SHOULDER": 51.90403747558594,
+    "L_ELBOW": 36.50443649291992,
+    "L_HIP": 33.6619758605957,
+    "L_KNEE": 69.65817260742188
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_climbingdown_3_wimusim_params.pkl",
+   "label": 3,
+   "n_frames": 6530,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 138.956298828125,
+   "seg_speed_p90_dps": 252.85094517299106,
+   "per_sensor_speed_med_dps": {
+    "LHD": 99.55799102783203,
+    "WST": 86.89250946044922,
+    "LCH": 78.02438354492188,
+    "LUA": 112.75190734863281,
+    "LLA": 146.0287628173828,
+    "LTH": 198.3033905029297,
+    "LSH": 251.1351318359375
+   },
+   "amplitude_deg": 11.065762519836426,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 7.384100914001465,
+    "L_SHOULDER": 8.94459342956543,
+    "L_ELBOW": 21.013704299926758,
+    "L_HIP": 9.927743911743164,
+    "L_KNEE": 8.058670043945312
+   },
+   "median_angle_deg": {
+    "PELVIS": 12.320653915405273,
+    "L_SHOULDER": 52.524330139160156,
+    "L_ELBOW": 41.34358596801758,
+    "L_HIP": 38.17215347290039,
+    "L_KNEE": 84.69938659667969
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_climbingup_1_wimusim_params.pkl",
+   "label": 6,
+   "n_frames": 7869,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 181.6571807861328,
+   "seg_speed_p90_dps": 342.74709756033764,
+   "per_sensor_speed_med_dps": {
+    "LHD": 159.1483612060547,
+    "WST": 112.05614471435547,
+    "LCH": 113.84324645996094,
+    "LUA": 146.12765502929688,
+    "LLA": 196.40707397460938,
+    "LTH": 216.158203125,
+    "LSH": 327.8594970703125
+   },
+   "amplitude_deg": 13.016269874572753,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 8.197624206542969,
+    "L_SHOULDER": 11.273924827575684,
+    "L_ELBOW": 15.636051177978516,
+    "L_HIP": 16.706615447998047,
+    "L_KNEE": 13.267133712768555
+   },
+   "median_angle_deg": {
+    "PELVIS": 19.48630714416504,
+    "L_SHOULDER": 45.35761260986328,
+    "L_ELBOW": 49.008216857910156,
+    "L_HIP": 39.32599639892578,
+    "L_KNEE": 48.4380989074707
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_climbingup_2_wimusim_params.pkl",
+   "label": 6,
+   "n_frames": 6920,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 178.59286499023438,
+   "seg_speed_p90_dps": 337.50029166085375,
+   "per_sensor_speed_med_dps": {
+    "LHD": 176.8018798828125,
+    "WST": 120.27429962158203,
+    "LCH": 122.30165100097656,
+    "LUA": 154.634521484375,
+    "LLA": 204.94178771972656,
+    "LTH": 208.72439575195312,
+    "LSH": 262.4715576171875
+   },
+   "amplitude_deg": 12.003873729705811,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 7.8878703117370605,
+    "L_SHOULDER": 12.111886978149414,
+    "L_ELBOW": 12.635302543640137,
+    "L_HIP": 14.283761024475098,
+    "L_KNEE": 13.100547790527344
+   },
+   "median_angle_deg": {
+    "PELVIS": 14.958147048950195,
+    "L_SHOULDER": 45.68054962158203,
+    "L_ELBOW": 46.30810546875,
+    "L_HIP": 31.07492446899414,
+    "L_KNEE": 40.858707427978516
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_climbingup_3_wimusim_params.pkl",
+   "label": 6,
+   "n_frames": 8466,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 146.9989776611328,
+   "seg_speed_p90_dps": 273.54168483189176,
+   "per_sensor_speed_med_dps": {
+    "LHD": 136.0469512939453,
+    "WST": 92.82732391357422,
+    "LCH": 101.40896606445312,
+    "LUA": 132.3400421142578,
+    "LLA": 173.11636352539062,
+    "LTH": 168.45787048339844,
+    "LSH": 224.79531860351562
+   },
+   "amplitude_deg": 12.866229438781739,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 6.448254585266113,
+    "L_SHOULDER": 10.623411178588867,
+    "L_ELBOW": 12.975744247436523,
+    "L_HIP": 17.13037109375,
+    "L_KNEE": 17.153366088867188
+   },
+   "median_angle_deg": {
+    "PELVIS": 13.466802597045898,
+    "L_SHOULDER": 44.21194839477539,
+    "L_ELBOW": 51.203731536865234,
+    "L_HIP": 45.143150329589844,
+    "L_KNEE": 45.20429992675781
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_jumping_1_wimusim_params.pkl",
+   "label": 7,
+   "n_frames": 2555,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 257.40008544921875,
+   "seg_speed_p90_dps": 487.49653843471003,
+   "per_sensor_speed_med_dps": {
+    "LHD": 249.55801391601562,
+    "WST": 170.66677856445312,
+    "LCH": 239.06561279296875,
+    "LUA": 242.7717742919922,
+    "LLA": 287.3293151855469,
+    "LTH": 270.2725830078125,
+    "LSH": 342.1365966796875
+   },
+   "amplitude_deg": 9.167912912368774,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.936594247817993,
+    "L_SHOULDER": 6.8437957763671875,
+    "L_ELBOW": 17.5264892578125,
+    "L_HIP": 8.392961502075195,
+    "L_KNEE": 9.139723777770996
+   },
+   "median_angle_deg": {
+    "PELVIS": 7.638983726501465,
+    "L_SHOULDER": 50.1599006652832,
+    "L_ELBOW": 33.41980743408203,
+    "L_HIP": 11.115373611450195,
+    "L_KNEE": 15.519848823547363
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_lying_1_wimusim_params.pkl",
+   "label": 2,
+   "n_frames": 19053,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 47.52579116821289,
+   "seg_speed_p90_dps": 100.07320033482144,
+   "per_sensor_speed_med_dps": {
+    "LHD": 42.51527786254883,
+    "WST": 34.767574310302734,
+    "LCH": 36.449100494384766,
+    "LUA": 61.61892318725586,
+    "LLA": 67.70873260498047,
+    "LTH": 39.84678649902344,
+    "LSH": 49.77415466308594
+   },
+   "amplitude_deg": 8.891026735305786,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.6460964679718018,
+    "L_SHOULDER": 8.745768547058105,
+    "L_ELBOW": 19.295291900634766,
+    "L_HIP": 8.984647750854492,
+    "L_KNEE": 3.7833290100097656
+   },
+   "median_angle_deg": {
+    "PELVIS": 36.69145584106445,
+    "L_SHOULDER": 43.92319107055664,
+    "L_ELBOW": 143.4305419921875,
+    "L_HIP": 48.7579460144043,
+    "L_KNEE": 46.2730827331543
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_running_1_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 5449,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 267.2454528808594,
+   "seg_speed_p90_dps": 544.1453587123326,
+   "per_sensor_speed_med_dps": {
+    "LHD": 199.14039611816406,
+    "WST": 218.4466552734375,
+    "LCH": 181.11981201171875,
+    "LUA": 251.06491088867188,
+    "LLA": 309.96917724609375,
+    "LTH": 324.7548828125,
+    "LSH": 386.22247314453125
+   },
+   "amplitude_deg": 15.249538230895997,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 6.4001264572143555,
+    "L_SHOULDER": 10.798563957214355,
+    "L_ELBOW": 28.378461837768555,
+    "L_HIP": 12.453059196472168,
+    "L_KNEE": 18.217479705810547
+   },
+   "median_angle_deg": {
+    "PELVIS": 9.771993637084961,
+    "L_SHOULDER": 47.201873779296875,
+    "L_ELBOW": 94.27928161621094,
+    "L_HIP": 29.83672332763672,
+    "L_KNEE": 55.991363525390625
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_running_2_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 2206,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 332.8451232910156,
+   "seg_speed_p90_dps": 631.1027195521764,
+   "per_sensor_speed_med_dps": {
+    "LHD": 251.13229370117188,
+    "WST": 264.8995666503906,
+    "LCH": 247.25051879882812,
+    "LUA": 337.9827880859375,
+    "LLA": 481.01513671875,
+    "LTH": 350.06719970703125,
+    "LSH": 397.5683288574219
+   },
+   "amplitude_deg": 13.903433036804199,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 7.216444969177246,
+    "L_SHOULDER": 9.954980850219727,
+    "L_ELBOW": 23.787744522094727,
+    "L_HIP": 13.122013092041016,
+    "L_KNEE": 15.435981750488281
+   },
+   "median_angle_deg": {
+    "PELVIS": 11.583412170410156,
+    "L_SHOULDER": 45.09938049316406,
+    "L_ELBOW": 92.10922241210938,
+    "L_HIP": 23.633140563964844,
+    "L_KNEE": 47.99110412597656
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_running_3_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 2988,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 284.1808166503906,
+   "seg_speed_p90_dps": 525.2143127441407,
+   "per_sensor_speed_med_dps": {
+    "LHD": 209.9735107421875,
+    "WST": 232.6756591796875,
+    "LCH": 220.80885314941406,
+    "LUA": 264.9580993652344,
+    "LLA": 351.234375,
+    "LTH": 323.1652526855469,
+    "LSH": 386.4499816894531
+   },
+   "amplitude_deg": 10.384902000427246,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 4.654146194458008,
+    "L_SHOULDER": 7.434539794921875,
+    "L_ELBOW": 19.60926628112793,
+    "L_HIP": 6.710002899169922,
+    "L_KNEE": 13.516554832458496
+   },
+   "median_angle_deg": {
+    "PELVIS": 9.771459579467773,
+    "L_SHOULDER": 44.760841369628906,
+    "L_ELBOW": 109.58602142333984,
+    "L_HIP": 22.588298797607422,
+    "L_KNEE": 49.251155853271484
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_running_4_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 3049,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 233.0670623779297,
+   "seg_speed_p90_dps": 486.3297537667412,
+   "per_sensor_speed_med_dps": {
+    "LHD": 172.69044494628906,
+    "WST": 176.09695434570312,
+    "LCH": 164.01748657226562,
+    "LUA": 179.00238037109375,
+    "LLA": 268.3914794921875,
+    "LTH": 317.83319091796875,
+    "LSH": 353.43743896484375
+   },
+   "amplitude_deg": 13.841382312774659,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 5.535569667816162,
+    "L_SHOULDER": 9.871764183044434,
+    "L_ELBOW": 27.669185638427734,
+    "L_HIP": 9.31793212890625,
+    "L_KNEE": 16.81245994567871
+   },
+   "median_angle_deg": {
+    "PELVIS": 10.000417709350586,
+    "L_SHOULDER": 47.22970199584961,
+    "L_ELBOW": 91.2541732788086,
+    "L_HIP": 24.500293731689453,
+    "L_KNEE": 51.95600509643555
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_sitting_1_wimusim_params.pkl",
+   "label": 1,
+   "n_frames": 18818,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 63.59465789794922,
+   "seg_speed_p90_dps": 135.35811070033486,
+   "per_sensor_speed_med_dps": {
+    "LHD": 51.24551773071289,
+    "WST": 49.59693145751953,
+    "LCH": 45.72450637817383,
+    "LUA": 91.69722747802734,
+    "LLA": 91.83541107177734,
+    "LTH": 52.333675384521484,
+    "LSH": 62.72930145263672
+   },
+   "amplitude_deg": 15.484988975524903,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 8.00200080871582,
+    "L_SHOULDER": 9.592329978942871,
+    "L_ELBOW": 26.59705352783203,
+    "L_HIP": 10.189750671386719,
+    "L_KNEE": 23.04380989074707
+   },
+   "median_angle_deg": {
+    "PELVIS": 9.83537483215332,
+    "L_SHOULDER": 52.094329833984375,
+    "L_ELBOW": 67.43192291259766,
+    "L_HIP": 61.77842712402344,
+    "L_KNEE": 84.88314056396484
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_standing_1_wimusim_params.pkl",
+   "label": 5,
+   "n_frames": 18154,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 56.92673110961914,
+   "seg_speed_p90_dps": 123.40641784667972,
+   "per_sensor_speed_med_dps": {
+    "LHD": 48.924827575683594,
+    "WST": 41.117069244384766,
+    "LCH": 35.52914810180664,
+    "LUA": 56.62653350830078,
+    "LLA": 67.2598648071289,
+    "LTH": 67.2493896484375,
+    "LSH": 81.78031921386719
+   },
+   "amplitude_deg": 17.19178171157837,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 8.983407974243164,
+    "L_SHOULDER": 6.887919902801514,
+    "L_ELBOW": 51.913299560546875,
+    "L_HIP": 10.144246101379395,
+    "L_KNEE": 8.030035018920898
+   },
+   "median_angle_deg": {
+    "PELVIS": 3.9534244537353516,
+    "L_SHOULDER": 45.36040115356445,
+    "L_ELBOW": 27.011062622070312,
+    "L_HIP": 16.53387451171875,
+    "L_KNEE": 48.837039947509766
+   }
+  },
+  {
+   "subject": 4,
+   "file": "realworld_p004_walking_1_wimusim_params.pkl",
+   "label": 0,
+   "n_frames": 18541,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 145.64016723632812,
+   "seg_speed_p90_dps": 265.70469578334274,
+   "per_sensor_speed_med_dps": {
+    "LHD": 104.44465637207031,
+    "WST": 98.31182098388672,
+    "LCH": 78.54183197021484,
+    "LUA": 121.3822021484375,
+    "LLA": 148.93836975097656,
+    "LTH": 204.78695678710938,
+    "LSH": 263.07525634765625
+   },
+   "amplitude_deg": 7.683161973953247,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.3969194889068604,
+    "L_SHOULDER": 6.05954647064209,
+    "L_ELBOW": 13.68537712097168,
+    "L_HIP": 7.7358808517456055,
+    "L_KNEE": 7.5380859375
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.483340740203857,
+    "L_SHOULDER": 45.55414581298828,
+    "L_ELBOW": 33.495906829833984,
+    "L_HIP": 29.806333541870117,
+    "L_KNEE": 68.40049743652344
+   }
+  },
+  {
+   "subject": 5,
+   "file": "realworld_p005_climbingdown_1_wimusim_params.pkl",
+   "label": 3,
+   "n_frames": 15055,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 185.99270629882812,
+   "seg_speed_p90_dps": 364.958614894322,
+   "per_sensor_speed_med_dps": {
+    "LHD": 129.96551513671875,
+    "WST": 101.40200805664062,
+    "LCH": 89.53592681884766,
+    "LUA": 131.43988037109375,
+    "LLA": 209.89962768554688,
+    "LTH": 259.72515869140625,
+    "LSH": 379.98095703125
+   },
+   "amplitude_deg": 13.881974029541016,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 6.94497013092041,
+    "L_SHOULDER": 13.359613418579102,
+    "L_ELBOW": 22.597314834594727,
+    "L_HIP": 10.981319427490234,
+    "L_KNEE": 15.526652336120605
+   },
+   "median_angle_deg": {
+    "PELVIS": 6.936039924621582,
+    "L_SHOULDER": 51.31514358520508,
+    "L_ELBOW": 38.85851287841797,
+    "L_HIP": 40.55448913574219,
+    "L_KNEE": 89.07661437988281
+   }
+  },
+  {
+   "subject": 5,
+   "file": "realworld_p005_climbingup_1_wimusim_params.pkl",
+   "label": 6,
+   "n_frames": 17936,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 178.87765502929688,
+   "seg_speed_p90_dps": 334.98161882672997,
+   "per_sensor_speed_med_dps": {
+    "LHD": 133.0833282470703,
+    "WST": 112.44529724121094,
+    "LCH": 104.56937408447266,
+    "LUA": 151.42042541503906,
+    "LLA": 202.68008422851562,
+    "LTH": 220.85037231445312,
+    "LSH": 327.0947570800781
+   },
+   "amplitude_deg": 16.505053329467774,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 8.893712043762207,
+    "L_SHOULDER": 11.664061546325684,
+    "L_ELBOW": 22.116287231445312,
+    "L_HIP": 16.065906524658203,
+    "L_KNEE": 23.78529930114746
+   },
+   "median_angle_deg": {
+    "PELVIS": 9.000190734863281,
+    "L_SHOULDER": 49.54454803466797,
+    "L_ELBOW": 37.468910217285156,
+    "L_HIP": 30.07152557373047,
+    "L_KNEE": 48.69168472290039
+   }
+  },
+  {
+   "subject": 5,
+   "file": "realworld_p005_jumping_1_wimusim_params.pkl",
+   "label": 7,
+   "n_frames": 2800,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 211.3149871826172,
+   "seg_speed_p90_dps": 409.28040204729365,
+   "per_sensor_speed_med_dps": {
+    "LHD": 152.45465087890625,
+    "WST": 126.58753204345703,
+    "LCH": 145.58900451660156,
+    "LUA": 187.8114471435547,
+    "LLA": 215.18588256835938,
+    "LTH": 324.2962341308594,
+    "LSH": 327.2801818847656
+   },
+   "amplitude_deg": 9.58984317779541,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.432896614074707,
+    "L_SHOULDER": 6.594661235809326,
+    "L_ELBOW": 24.03907012939453,
+    "L_HIP": 6.864617824554443,
+    "L_KNEE": 8.017970085144043
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.406197547912598,
+    "L_SHOULDER": 54.60455322265625,
+    "L_ELBOW": 49.03935241699219,
+    "L_HIP": 16.839439392089844,
+    "L_KNEE": 20.190614700317383
+   }
+  },
+  {
+   "subject": 5,
+   "file": "realworld_p005_lying_1_wimusim_params.pkl",
+   "label": 2,
+   "n_frames": 19672,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 57.2366828918457,
+   "seg_speed_p90_dps": 126.28153555733817,
+   "per_sensor_speed_med_dps": {
+    "LHD": 54.509437561035156,
+    "WST": 47.80329513549805,
+    "LCH": 54.78015899658203,
+    "LUA": 74.51447296142578,
+    "LLA": 79.43814086914062,
+    "LTH": 44.554073333740234,
+    "LSH": 45.057186126708984
+   },
+   "amplitude_deg": 17.97162494659424,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 6.576210975646973,
+    "L_SHOULDER": 7.908012390136719,
+    "L_ELBOW": 26.74319076538086,
+    "L_HIP": 28.518098831176758,
+    "L_KNEE": 20.112611770629883
+   },
+   "median_angle_deg": {
+    "PELVIS": 38.67107391357422,
+    "L_SHOULDER": 46.362281799316406,
+    "L_ELBOW": 104.42565155029297,
+    "L_HIP": 84.9285888671875,
+    "L_KNEE": 47.97468566894531
+   }
+  },
+  {
+   "subject": 5,
+   "file": "realworld_p005_running_1_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 3511,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 268.83746337890625,
+   "seg_speed_p90_dps": 497.06772373744417,
+   "per_sensor_speed_med_dps": {
+    "LHD": 302.3106689453125,
+    "WST": 189.65611267089844,
+    "LCH": 215.2906494140625,
+    "LUA": 208.66021728515625,
+    "LLA": 253.8229217529297,
+    "LTH": 347.28460693359375,
+    "LSH": 364.83721923828125
+   },
+   "amplitude_deg": 8.820555496215821,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.3677735328674316,
+    "L_SHOULDER": 9.16777229309082,
+    "L_ELBOW": 12.037108421325684,
+    "L_HIP": 7.891686916351318,
+    "L_KNEE": 11.638436317443848
+   },
+   "median_angle_deg": {
+    "PELVIS": 7.212629795074463,
+    "L_SHOULDER": 49.92234802246094,
+    "L_ELBOW": 91.29447174072266,
+    "L_HIP": 29.45199203491211,
+    "L_KNEE": 61.186859130859375
+   }
+  },
+  {
+   "subject": 5,
+   "file": "realworld_p005_running_2_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 4821,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 252.52584838867188,
+   "seg_speed_p90_dps": 449.4377149309431,
+   "per_sensor_speed_med_dps": {
+    "LHD": 269.811767578125,
+    "WST": 182.8778076171875,
+    "LCH": 210.1547088623047,
+    "LUA": 206.47166442871094,
+    "LLA": 248.33599853515625,
+    "LTH": 315.13507080078125,
+    "LSH": 334.893798828125
+   },
+   "amplitude_deg": 8.696132850646972,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.479719638824463,
+    "L_SHOULDER": 7.085561752319336,
+    "L_ELBOW": 13.755354881286621,
+    "L_HIP": 7.43812894821167,
+    "L_KNEE": 11.721899032592773
+   },
+   "median_angle_deg": {
+    "PELVIS": 6.633122444152832,
+    "L_SHOULDER": 40.86366653442383,
+    "L_ELBOW": 95.45436096191406,
+    "L_HIP": 27.10260009765625,
+    "L_KNEE": 54.744720458984375
+   }
+  },
+  {
+   "subject": 5,
+   "file": "realworld_p005_running_3_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 4111,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 267.5276184082031,
+   "seg_speed_p90_dps": 475.67744053431915,
+   "per_sensor_speed_med_dps": {
+    "LHD": 265.6835632324219,
+    "WST": 184.5694580078125,
+    "LCH": 215.12689208984375,
+    "LUA": 219.22134399414062,
+    "LLA": 273.7129211425781,
+    "LTH": 400.03082275390625,
+    "LSH": 314.34844970703125
+   },
+   "amplitude_deg": 9.152833127975464,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.1952922344207764,
+    "L_SHOULDER": 8.661887168884277,
+    "L_ELBOW": 14.742148399353027,
+    "L_HIP": 7.887162208557129,
+    "L_KNEE": 11.27767562866211
+   },
+   "median_angle_deg": {
+    "PELVIS": 6.73300313949585,
+    "L_SHOULDER": 47.751033782958984,
+    "L_ELBOW": 95.68663024902344,
+    "L_HIP": 27.011262893676758,
+    "L_KNEE": 55.334373474121094
+   }
+  },
+  {
+   "subject": 5,
+   "file": "realworld_p005_running_4_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 5593,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 231.08897399902344,
+   "seg_speed_p90_dps": 416.38103441510884,
+   "per_sensor_speed_med_dps": {
+    "LHD": 212.65365600585938,
+    "WST": 151.12698364257812,
+    "LCH": 185.21551513671875,
+    "LUA": 179.26205444335938,
+    "LLA": 219.9099884033203,
+    "LTH": 328.7201843261719,
+    "LSH": 340.7344970703125
+   },
+   "amplitude_deg": 8.97528009414673,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.6114745140075684,
+    "L_SHOULDER": 7.037714958190918,
+    "L_ELBOW": 13.51353645324707,
+    "L_HIP": 9.07308292388916,
+    "L_KNEE": 11.640591621398926
+   },
+   "median_angle_deg": {
+    "PELVIS": 6.274848461151123,
+    "L_SHOULDER": 43.15501022338867,
+    "L_ELBOW": 94.2909164428711,
+    "L_HIP": 33.48200607299805,
+    "L_KNEE": 78.09069061279297
+   }
+  },
+  {
+   "subject": 5,
+   "file": "realworld_p005_sitting_1_wimusim_params.pkl",
+   "label": 1,
+   "n_frames": 19030,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 50.91135787963867,
+   "seg_speed_p90_dps": 109.60386112758091,
+   "per_sensor_speed_med_dps": {
+    "LHD": 48.62152099609375,
+    "WST": 34.071739196777344,
+    "LCH": 36.119056701660156,
+    "LUA": 69.65750122070312,
+    "LLA": 75.03265380859375,
+    "LTH": 43.70807647705078,
+    "LSH": 49.16898727416992
+   },
+   "amplitude_deg": 19.35813264846802,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 7.445705890655518,
+    "L_SHOULDER": 22.388504028320312,
+    "L_ELBOW": 29.042818069458008,
+    "L_HIP": 19.250873565673828,
+    "L_KNEE": 18.662761688232422
+   },
+   "median_angle_deg": {
+    "PELVIS": 5.209559917449951,
+    "L_SHOULDER": 21.577194213867188,
+    "L_ELBOW": 61.12373352050781,
+    "L_HIP": 98.41864776611328,
+    "L_KNEE": 83.38392639160156
+   }
+  },
+  {
+   "subject": 5,
+   "file": "realworld_p005_standing_1_wimusim_params.pkl",
+   "label": 5,
+   "n_frames": 17978,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 49.68425750732422,
+   "seg_speed_p90_dps": 108.15218331473214,
+   "per_sensor_speed_med_dps": {
+    "LHD": 51.20426559448242,
+    "WST": 33.00048828125,
+    "LCH": 37.04336929321289,
+    "LUA": 55.93812942504883,
+    "LLA": 63.676692962646484,
+    "LTH": 45.801475524902344,
+    "LSH": 61.1253547668457
+   },
+   "amplitude_deg": 9.115955638885499,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.3471336364746094,
+    "L_SHOULDER": 8.967483520507812,
+    "L_ELBOW": 21.1160945892334,
+    "L_HIP": 4.775278568267822,
+    "L_KNEE": 7.373787879943848
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.626524925231934,
+    "L_SHOULDER": 54.76982498168945,
+    "L_ELBOW": 26.065855026245117,
+    "L_HIP": 12.566961288452148,
+    "L_KNEE": 16.646543502807617
+   }
+  },
+  {
+   "subject": 5,
+   "file": "realworld_p005_walking_1_wimusim_params.pkl",
+   "label": 0,
+   "n_frames": 20271,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 173.73765563964844,
+   "seg_speed_p90_dps": 305.5868567330498,
+   "per_sensor_speed_med_dps": {
+    "LHD": 106.25363159179688,
+    "WST": 89.37841796875,
+    "LCH": 79.61531829833984,
+    "LUA": 111.02975463867188,
+    "LLA": 185.41709899902344,
+    "LTH": 241.3373260498047,
+    "LSH": 403.132080078125
+   },
+   "amplitude_deg": 9.208070325851441,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.389258623123169,
+    "L_SHOULDER": 5.348280429840088,
+    "L_ELBOW": 17.85152244567871,
+    "L_HIP": 8.271977424621582,
+    "L_KNEE": 12.179312705993652
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.245728969573975,
+    "L_SHOULDER": 47.007110595703125,
+    "L_ELBOW": 27.215164184570312,
+    "L_HIP": 22.7502498626709,
+    "L_KNEE": 60.35464096069336
+   }
+  },
+  {
+   "subject": 8,
+   "file": "realworld_p008_climbingdown_1_wimusim_params.pkl",
+   "label": 3,
+   "n_frames": 13138,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 146.7470245361328,
+   "seg_speed_p90_dps": 274.04145900181356,
+   "per_sensor_speed_med_dps": {
+    "LHD": 96.6787338256836,
+    "WST": 100.64186096191406,
+    "LCH": 85.09843444824219,
+    "LUA": 93.3042221069336,
+    "LLA": 154.97137451171875,
+    "LTH": 203.1871795654297,
+    "LSH": 293.3473205566406
+   },
+   "amplitude_deg": 6.806551218032837,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.76921010017395,
+    "L_SHOULDER": 4.571654796600342,
+    "L_ELBOW": 8.419197082519531,
+    "L_HIP": 6.8883280754089355,
+    "L_KNEE": 10.384366035461426
+   },
+   "median_angle_deg": {
+    "PELVIS": 5.188950538635254,
+    "L_SHOULDER": 41.24605941772461,
+    "L_ELBOW": 50.416099548339844,
+    "L_HIP": 46.31755828857422,
+    "L_KNEE": 107.95960998535156
+   }
+  },
+  {
+   "subject": 8,
+   "file": "realworld_p008_climbingup_1_wimusim_params.pkl",
+   "label": 6,
+   "n_frames": 22587,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 135.13055419921875,
+   "seg_speed_p90_dps": 291.12620544433594,
+   "per_sensor_speed_med_dps": {
+    "LHD": 122.02191162109375,
+    "WST": 82.799072265625,
+    "LCH": 93.00929260253906,
+    "LUA": 100.6628646850586,
+    "LLA": 139.887451171875,
+    "LTH": 172.21849060058594,
+    "LSH": 235.31475830078125
+   },
+   "amplitude_deg": 18.30117893218994,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 5.938803672790527,
+    "L_SHOULDER": 19.54561424255371,
+    "L_ELBOW": 19.553159713745117,
+    "L_HIP": 20.303285598754883,
+    "L_KNEE": 26.16503143310547
+   },
+   "median_angle_deg": {
+    "PELVIS": 3.827730417251587,
+    "L_SHOULDER": 39.54814910888672,
+    "L_ELBOW": 44.825469970703125,
+    "L_HIP": 36.708797454833984,
+    "L_KNEE": 65.9193115234375
+   }
+  },
+  {
+   "subject": 8,
+   "file": "realworld_p008_jumping_1_wimusim_params.pkl",
+   "label": 7,
+   "n_frames": 2983,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 246.24977111816406,
+   "seg_speed_p90_dps": 506.2745274135045,
+   "per_sensor_speed_med_dps": {
+    "LHD": 178.03326416015625,
+    "WST": 241.2876739501953,
+    "LCH": 226.19265747070312,
+    "LUA": 193.87344360351562,
+    "LLA": 279.6891784667969,
+    "LTH": 288.7713623046875,
+    "LSH": 315.9008483886719
+   },
+   "amplitude_deg": 8.697810649871826,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 6.708582878112793,
+    "L_SHOULDER": 8.019303321838379,
+    "L_ELBOW": 14.329660415649414,
+    "L_HIP": 5.631749629974365,
+    "L_KNEE": 8.79975700378418
+   },
+   "median_angle_deg": {
+    "PELVIS": 13.277487754821777,
+    "L_SHOULDER": 44.13645935058594,
+    "L_ELBOW": 99.15814971923828,
+    "L_HIP": 16.491817474365234,
+    "L_KNEE": 27.40587043762207
+   }
+  },
+  {
+   "subject": 8,
+   "file": "realworld_p008_lying_1_wimusim_params.pkl",
+   "label": 2,
+   "n_frames": 18892,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 47.23973846435547,
+   "seg_speed_p90_dps": 101.23259626116071,
+   "per_sensor_speed_med_dps": {
+    "LHD": 48.85277557373047,
+    "WST": 32.76483917236328,
+    "LCH": 40.356201171875,
+    "LUA": 49.15465545654297,
+    "LLA": 60.19632339477539,
+    "LTH": 44.25265121459961,
+    "LSH": 55.1007080078125
+   },
+   "amplitude_deg": 14.01077299118042,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 6.3207478523254395,
+    "L_SHOULDER": 14.684537887573242,
+    "L_ELBOW": 14.786653518676758,
+    "L_HIP": 10.13254451751709,
+    "L_KNEE": 24.12938117980957
+   },
+   "median_angle_deg": {
+    "PELVIS": 10.561851501464844,
+    "L_SHOULDER": 57.310699462890625,
+    "L_ELBOW": 43.69573211669922,
+    "L_HIP": 27.62403106689453,
+    "L_KNEE": 63.10528564453125
+   }
+  },
+  {
+   "subject": 8,
+   "file": "realworld_p008_running_1_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 18313,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 198.9312744140625,
+   "seg_speed_p90_dps": 360.5527136666434,
+   "per_sensor_speed_med_dps": {
+    "LHD": 116.99005126953125,
+    "WST": 218.55154418945312,
+    "LCH": 184.77362060546875,
+    "LUA": 187.25146484375,
+    "LLA": 229.22494506835938,
+    "LTH": 206.84683227539062,
+    "LSH": 248.88046264648438
+   },
+   "amplitude_deg": 6.917652988433838,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.5947704315185547,
+    "L_SHOULDER": 7.386194705963135,
+    "L_ELBOW": 9.996573448181152,
+    "L_HIP": 5.393194198608398,
+    "L_KNEE": 8.21753215789795
+   },
+   "median_angle_deg": {
+    "PELVIS": 7.104903697967529,
+    "L_SHOULDER": 43.03841018676758,
+    "L_ELBOW": 63.55442810058594,
+    "L_HIP": 17.681488037109375,
+    "L_KNEE": 37.71817398071289
+   }
+  },
+  {
+   "subject": 8,
+   "file": "realworld_p008_sitting_1_wimusim_params.pkl",
+   "label": 1,
+   "n_frames": 19552,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 43.770328521728516,
+   "seg_speed_p90_dps": 97.55542319161552,
+   "per_sensor_speed_med_dps": {
+    "LHD": 40.6345329284668,
+    "WST": 34.767574310302734,
+    "LCH": 37.75907516479492,
+    "LUA": 53.42604064941406,
+    "LLA": 57.73529815673828,
+    "LTH": 37.721744537353516,
+    "LSH": 44.348060607910156
+   },
+   "amplitude_deg": 5.918404388427734,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.7537479400634766,
+    "L_SHOULDER": 2.508052349090576,
+    "L_ELBOW": 10.28864860534668,
+    "L_HIP": 7.194735050201416,
+    "L_KNEE": 5.846837997436523
+   },
+   "median_angle_deg": {
+    "PELVIS": 6.185925483703613,
+    "L_SHOULDER": 38.10602569580078,
+    "L_ELBOW": 81.62307739257812,
+    "L_HIP": 79.40535736083984,
+    "L_KNEE": 72.68284606933594
+   }
+  },
+  {
+   "subject": 8,
+   "file": "realworld_p008_standing_1_wimusim_params.pkl",
+   "label": 5,
+   "n_frames": 18743,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 42.765960693359375,
+   "seg_speed_p90_dps": 92.57600359235494,
+   "per_sensor_speed_med_dps": {
+    "LHD": 37.00531768798828,
+    "WST": 28.461912155151367,
+    "LCH": 31.019926071166992,
+    "LUA": 42.44894790649414,
+    "LLA": 55.196510314941406,
+    "LTH": 50.80372619628906,
+    "LSH": 54.42538070678711
+   },
+   "amplitude_deg": 3.4205082178115847,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 1.7453635931015015,
+    "L_SHOULDER": 3.6694674491882324,
+    "L_ELBOW": 5.997644901275635,
+    "L_HIP": 2.789062738418579,
+    "L_KNEE": 2.9010024070739746
+   },
+   "median_angle_deg": {
+    "PELVIS": 2.6248397827148438,
+    "L_SHOULDER": 52.54133605957031,
+    "L_ELBOW": 30.881258010864258,
+    "L_HIP": 12.503320693969727,
+    "L_KNEE": 9.846086502075195
+   }
+  },
+  {
+   "subject": 8,
+   "file": "realworld_p008_walking_1_wimusim_params.pkl",
+   "label": 0,
+   "n_frames": 19725,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 134.22047424316406,
+   "seg_speed_p90_dps": 249.96684265136722,
+   "per_sensor_speed_med_dps": {
+    "LHD": 82.4067611694336,
+    "WST": 87.90011596679688,
+    "LCH": 75.99353790283203,
+    "LUA": 96.34294128417969,
+    "LLA": 145.8259735107422,
+    "LTH": 197.78912353515625,
+    "LSH": 253.28482055664062
+   },
+   "amplitude_deg": 6.400515222549439,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.366995096206665,
+    "L_SHOULDER": 5.163098335266113,
+    "L_ELBOW": 9.274800300598145,
+    "L_HIP": 5.241702079772949,
+    "L_KNEE": 8.95598030090332
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.902011394500732,
+    "L_SHOULDER": 47.1412353515625,
+    "L_ELBOW": 34.056243896484375,
+    "L_HIP": 22.66767692565918,
+    "L_KNEE": 65.37904357910156
+   }
+  },
+  {
+   "subject": 9,
+   "file": "realworld_p009_climbingdown_1_wimusim_params.pkl",
+   "label": 3,
+   "n_frames": 14806,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 165.79324340820312,
+   "seg_speed_p90_dps": 314.11144845145094,
+   "per_sensor_speed_med_dps": {
+    "LHD": 96.9261703491211,
+    "WST": 94.780029296875,
+    "LCH": 78.5194091796875,
+    "LUA": 98.24014282226562,
+    "LLA": 145.73898315429688,
+    "LTH": 302.46697998046875,
+    "LSH": 343.8809814453125
+   },
+   "amplitude_deg": 10.019521617889405,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 6.304856777191162,
+    "L_SHOULDER": 11.952560424804688,
+    "L_ELBOW": 10.888849258422852,
+    "L_HIP": 9.521800994873047,
+    "L_KNEE": 11.429540634155273
+   },
+   "median_angle_deg": {
+    "PELVIS": 6.275910377502441,
+    "L_SHOULDER": 44.777976989746094,
+    "L_ELBOW": 36.01154327392578,
+    "L_HIP": 41.93564987182617,
+    "L_KNEE": 92.05781555175781
+   }
+  },
+  {
+   "subject": 9,
+   "file": "realworld_p009_climbingup_1_wimusim_params.pkl",
+   "label": 6,
+   "n_frames": 16202,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 165.8830108642578,
+   "seg_speed_p90_dps": 309.5278058733259,
+   "per_sensor_speed_med_dps": {
+    "LHD": 128.60855102539062,
+    "WST": 106.70355224609375,
+    "LCH": 100.19285583496094,
+    "LUA": 117.16456604003906,
+    "LLA": 151.33663940429688,
+    "LTH": 245.64857482910156,
+    "LSH": 311.5263366699219
+   },
+   "amplitude_deg": 13.872489738464356,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 9.438630104064941,
+    "L_SHOULDER": 12.892220497131348,
+    "L_ELBOW": 8.90025520324707,
+    "L_HIP": 15.44714069366455,
+    "L_KNEE": 22.684202194213867
+   },
+   "median_angle_deg": {
+    "PELVIS": 8.937723159790039,
+    "L_SHOULDER": 43.51658630371094,
+    "L_ELBOW": 41.485313415527344,
+    "L_HIP": 34.47621154785156,
+    "L_KNEE": 51.80854034423828
+   }
+  },
+  {
+   "subject": 9,
+   "file": "realworld_p009_jumping_1_wimusim_params.pkl",
+   "label": 7,
+   "n_frames": 2989,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 243.32009887695312,
+   "seg_speed_p90_dps": 471.1276081630163,
+   "per_sensor_speed_med_dps": {
+    "LHD": 129.26699829101562,
+    "WST": 193.9879150390625,
+    "LCH": 213.19161987304688,
+    "LUA": 184.99661254882812,
+    "LLA": 178.1737060546875,
+    "LTH": 351.0354309082031,
+    "LSH": 452.58843994140625
+   },
+   "amplitude_deg": 9.71350908279419,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 4.104231357574463,
+    "L_SHOULDER": 6.27091646194458,
+    "L_ELBOW": 22.940237045288086,
+    "L_HIP": 6.8572611808776855,
+    "L_KNEE": 8.394899368286133
+   },
+   "median_angle_deg": {
+    "PELVIS": 5.907376289367676,
+    "L_SHOULDER": 48.929542541503906,
+    "L_ELBOW": 58.763729095458984,
+    "L_HIP": 14.98862075805664,
+    "L_KNEE": 24.576406478881836
+   }
+  },
+  {
+   "subject": 9,
+   "file": "realworld_p009_lying_1_wimusim_params.pkl",
+   "label": 2,
+   "n_frames": 18730,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 36.117122650146484,
+   "seg_speed_p90_dps": 76.13573117937361,
+   "per_sensor_speed_med_dps": {
+    "LHD": 30.860553741455078,
+    "WST": 28.28813362121582,
+    "LCH": 25.56753921508789,
+    "LUA": 33.67662048339844,
+    "LLA": 35.290428161621094,
+    "LTH": 47.68526077270508,
+    "LSH": 51.45130157470703
+   },
+   "amplitude_deg": 8.90404748916626,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 7.8213019371032715,
+    "L_SHOULDER": 6.446811199188232,
+    "L_ELBOW": 6.8307785987854,
+    "L_HIP": 8.511982917785645,
+    "L_KNEE": 14.90936279296875
+   },
+   "median_angle_deg": {
+    "PELVIS": 11.459724426269531,
+    "L_SHOULDER": 15.722322463989258,
+    "L_ELBOW": 31.566787719726562,
+    "L_HIP": 29.807209014892578,
+    "L_KNEE": 56.05392074584961
+   }
+  },
+  {
+   "subject": 9,
+   "file": "realworld_p009_running_1_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 3533,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 321.1241149902344,
+   "seg_speed_p90_dps": 594.5563646589007,
+   "per_sensor_speed_med_dps": {
+    "LHD": 194.32369995117188,
+    "WST": 240.1102294921875,
+    "LCH": 178.38916015625,
+    "LUA": 200.74081420898438,
+    "LLA": 223.97848510742188,
+    "LTH": 621.9154052734375,
+    "LSH": 588.4110717773438
+   },
+   "amplitude_deg": 12.854860782623291,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 4.76570987701416,
+    "L_SHOULDER": 7.7548956871032715,
+    "L_ELBOW": 19.531970977783203,
+    "L_HIP": 12.058427810668945,
+    "L_KNEE": 20.163299560546875
+   },
+   "median_angle_deg": {
+    "PELVIS": 9.049140930175781,
+    "L_SHOULDER": 42.61429214477539,
+    "L_ELBOW": 95.69588470458984,
+    "L_HIP": 32.907325744628906,
+    "L_KNEE": 56.995601654052734
+   }
+  },
+  {
+   "subject": 9,
+   "file": "realworld_p009_running_2_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 14251,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 292.43963623046875,
+   "seg_speed_p90_dps": 534.8956215994699,
+   "per_sensor_speed_med_dps": {
+    "LHD": 186.63697814941406,
+    "WST": 220.68272399902344,
+    "LCH": 188.30050659179688,
+    "LUA": 227.87709045410156,
+    "LLA": 268.58453369140625,
+    "LTH": 461.52362060546875,
+    "LSH": 493.471923828125
+   },
+   "amplitude_deg": 10.986700534820557,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 5.095845699310303,
+    "L_SHOULDER": 9.945075035095215,
+    "L_ELBOW": 10.775936126708984,
+    "L_HIP": 11.569160461425781,
+    "L_KNEE": 17.5474853515625
+   },
+   "median_angle_deg": {
+    "PELVIS": 8.7125883102417,
+    "L_SHOULDER": 41.686153411865234,
+    "L_ELBOW": 93.97307586669922,
+    "L_HIP": 29.4067325592041,
+    "L_KNEE": 60.105648040771484
+   }
+  },
+  {
+   "subject": 9,
+   "file": "realworld_p009_sitting_1_wimusim_params.pkl",
+   "label": 1,
+   "n_frames": 19019,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 55.410884857177734,
+   "seg_speed_p90_dps": 122.78822958809987,
+   "per_sensor_speed_med_dps": {
+    "LHD": 49.943695068359375,
+    "WST": 42.15753936767578,
+    "LCH": 45.98566436767578,
+    "LUA": 70.67155456542969,
+    "LLA": 77.07965850830078,
+    "LTH": 51.80605697631836,
+    "LSH": 50.23201370239258
+   },
+   "amplitude_deg": 6.779757022857666,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.6048803329467773,
+    "L_SHOULDER": 5.972689628601074,
+    "L_ELBOW": 8.114627838134766,
+    "L_HIP": 6.001680850982666,
+    "L_KNEE": 10.204906463623047
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.991199970245361,
+    "L_SHOULDER": 48.73456954956055,
+    "L_ELBOW": 65.35152435302734,
+    "L_HIP": 44.64194107055664,
+    "L_KNEE": 55.824092864990234
+   }
+  },
+  {
+   "subject": 9,
+   "file": "realworld_p009_standing_1_wimusim_params.pkl",
+   "label": 5,
+   "n_frames": 13678,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 32.64710998535156,
+   "seg_speed_p90_dps": 67.82182137625557,
+   "per_sensor_speed_med_dps": {
+    "LHD": 34.60511016845703,
+    "WST": 26.381132125854492,
+    "LCH": 27.53095245361328,
+    "LUA": 32.244728088378906,
+    "LLA": 35.290428161621094,
+    "LTH": 32.80781173706055,
+    "LSH": 39.66960525512695
+   },
+   "amplitude_deg": 2.797003412246704,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.2269818782806396,
+    "L_SHOULDER": 3.772522449493408,
+    "L_ELBOW": 2.862220525741577,
+    "L_HIP": 2.800302505493164,
+    "L_KNEE": 2.3229897022247314
+   },
+   "median_angle_deg": {
+    "PELVIS": 3.0406596660614014,
+    "L_SHOULDER": 59.81029510498047,
+    "L_ELBOW": 49.7713508605957,
+    "L_HIP": 9.511510848999023,
+    "L_KNEE": 9.647005081176758
+   }
+  },
+  {
+   "subject": 9,
+   "file": "realworld_p009_walking_1_wimusim_params.pkl",
+   "label": 0,
+   "n_frames": 18657,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 137.0468292236328,
+   "seg_speed_p90_dps": 254.1467846461705,
+   "per_sensor_speed_med_dps": {
+    "LHD": 78.24978637695312,
+    "WST": 73.05367279052734,
+    "LCH": 59.068153381347656,
+    "LUA": 90.84429931640625,
+    "LLA": 126.36750030517578,
+    "LTH": 230.77581787109375,
+    "LSH": 300.968505859375
+   },
+   "amplitude_deg": 6.263864898681641,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.3211019039154053,
+    "L_SHOULDER": 3.7575080394744873,
+    "L_ELBOW": 8.006437301635742,
+    "L_HIP": 7.397712230682373,
+    "L_KNEE": 9.836565017700195
+   },
+   "median_angle_deg": {
+    "PELVIS": 3.8504438400268555,
+    "L_SHOULDER": 48.00752258300781,
+    "L_ELBOW": 39.21260070800781,
+    "L_HIP": 30.962543487548828,
+    "L_KNEE": 76.7789306640625
+   }
+  },
+  {
+   "subject": 10,
+   "file": "realworld_p010_climbingdown_1_wimusim_params.pkl",
+   "label": 3,
+   "n_frames": 12844,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 198.96585083007812,
+   "seg_speed_p90_dps": 374.1493909563338,
+   "per_sensor_speed_med_dps": {
+    "LHD": 156.07688903808594,
+    "WST": 131.77447509765625,
+    "LCH": 118.01536560058594,
+    "LUA": 145.68577575683594,
+    "LLA": 234.83795166015625,
+    "LTH": 268.1957092285156,
+    "LSH": 338.1748046875
+   },
+   "amplitude_deg": 11.927422332763673,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 8.046585083007812,
+    "L_SHOULDER": 12.715246200561523,
+    "L_ELBOW": 16.468481063842773,
+    "L_HIP": 11.826521873474121,
+    "L_KNEE": 10.580277442932129
+   },
+   "median_angle_deg": {
+    "PELVIS": 7.493257999420166,
+    "L_SHOULDER": 45.00147247314453,
+    "L_ELBOW": 44.046424865722656,
+    "L_HIP": 38.38758850097656,
+    "L_KNEE": 87.16693878173828
+   }
+  },
+  {
+   "subject": 10,
+   "file": "realworld_p010_climbingup_1_wimusim_params.pkl",
+   "label": 6,
+   "n_frames": 13006,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 174.85012817382812,
+   "seg_speed_p90_dps": 311.4373866489955,
+   "per_sensor_speed_med_dps": {
+    "LHD": 127.4030990600586,
+    "WST": 106.49867248535156,
+    "LCH": 114.30337524414062,
+    "LUA": 150.4493865966797,
+    "LLA": 207.3760223388672,
+    "LTH": 223.44284057617188,
+    "LSH": 294.4775695800781
+   },
+   "amplitude_deg": 14.632454299926758,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 9.059781074523926,
+    "L_SHOULDER": 10.286921501159668,
+    "L_ELBOW": 20.77701187133789,
+    "L_HIP": 14.364280700683594,
+    "L_KNEE": 18.67427635192871
+   },
+   "median_angle_deg": {
+    "PELVIS": 9.30478286743164,
+    "L_SHOULDER": 40.8518180847168,
+    "L_ELBOW": 45.4068603515625,
+    "L_HIP": 35.228904724121094,
+    "L_KNEE": 53.584869384765625
+   }
+  },
+  {
+   "subject": 10,
+   "file": "realworld_p010_jumping_1_wimusim_params.pkl",
+   "label": 7,
+   "n_frames": 2895,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 270.6186218261719,
+   "seg_speed_p90_dps": 519.0088971819198,
+   "per_sensor_speed_med_dps": {
+    "LHD": 171.28707885742188,
+    "WST": 248.5091094970703,
+    "LCH": 258.8631591796875,
+    "LUA": 205.31459045410156,
+    "LLA": 224.40927124023438,
+    "LTH": 309.4555969238281,
+    "LSH": 476.49163818359375
+   },
+   "amplitude_deg": 7.339574813842773,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.3694987297058105,
+    "L_SHOULDER": 6.573076248168945,
+    "L_ELBOW": 12.391032218933105,
+    "L_HIP": 5.812168598175049,
+    "L_KNEE": 8.552098274230957
+   },
+   "median_angle_deg": {
+    "PELVIS": 5.404356002807617,
+    "L_SHOULDER": 42.60975646972656,
+    "L_ELBOW": 107.02226257324219,
+    "L_HIP": 15.270819664001465,
+    "L_KNEE": 16.85745620727539
+   }
+  },
+  {
+   "subject": 10,
+   "file": "realworld_p010_lying_1_wimusim_params.pkl",
+   "label": 2,
+   "n_frames": 18592,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 51.40480422973633,
+   "seg_speed_p90_dps": 114.4070690699986,
+   "per_sensor_speed_med_dps": {
+    "LHD": 49.082950592041016,
+    "WST": 29.81569480895996,
+    "LCH": 36.71867370605469,
+    "LUA": 72.97649383544922,
+    "LLA": 78.46556091308594,
+    "LTH": 43.31954574584961,
+    "LSH": 49.45469284057617
+   },
+   "amplitude_deg": 9.814275598526,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.1950395107269287,
+    "L_SHOULDER": 7.826171398162842,
+    "L_ELBOW": 27.55929183959961,
+    "L_HIP": 4.325170993804932,
+    "L_KNEE": 6.165704250335693
+   },
+   "median_angle_deg": {
+    "PELVIS": 11.562252044677734,
+    "L_SHOULDER": 26.298114776611328,
+    "L_ELBOW": 130.79928588867188,
+    "L_HIP": 45.437950134277344,
+    "L_KNEE": 93.09107971191406
+   }
+  },
+  {
+   "subject": 10,
+   "file": "realworld_p010_running_1_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 18458,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 302.27239990234375,
+   "seg_speed_p90_dps": 548.4502912248885,
+   "per_sensor_speed_med_dps": {
+    "LHD": 170.6275634765625,
+    "WST": 235.90122985839844,
+    "LCH": 216.12396240234375,
+    "LUA": 321.4646301269531,
+    "LLA": 365.80029296875,
+    "LTH": 364.50146484375,
+    "LSH": 441.48760986328125
+   },
+   "amplitude_deg": 12.547101783752442,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 4.246075630187988,
+    "L_SHOULDER": 10.431797981262207,
+    "L_ELBOW": 12.799173355102539,
+    "L_HIP": 10.893343925476074,
+    "L_KNEE": 24.3651180267334
+   },
+   "median_angle_deg": {
+    "PELVIS": 7.584376335144043,
+    "L_SHOULDER": 42.88442611694336,
+    "L_ELBOW": 93.60954284667969,
+    "L_HIP": 30.90924835205078,
+    "L_KNEE": 60.796302795410156
+   }
+  },
+  {
+   "subject": 10,
+   "file": "realworld_p010_sitting_1_wimusim_params.pkl",
+   "label": 1,
+   "n_frames": 18703,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 40.88666915893555,
+   "seg_speed_p90_dps": 91.61909572056365,
+   "per_sensor_speed_med_dps": {
+    "LHD": 36.48773193359375,
+    "WST": 26.220434188842773,
+    "LCH": 31.51555633544922,
+    "LUA": 53.254356384277344,
+    "LLA": 64.78443145751953,
+    "LTH": 35.647918701171875,
+    "LSH": 38.2962760925293
+   },
+   "amplitude_deg": 6.816010665893555,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 1.4581866264343262,
+    "L_SHOULDER": 5.313625335693359,
+    "L_ELBOW": 16.457889556884766,
+    "L_HIP": 5.840206146240234,
+    "L_KNEE": 5.010145664215088
+   },
+   "median_angle_deg": {
+    "PELVIS": 6.835999488830566,
+    "L_SHOULDER": 68.10358428955078,
+    "L_ELBOW": 51.311161041259766,
+    "L_HIP": 46.53028106689453,
+    "L_KNEE": 71.88780212402344
+   }
+  },
+  {
+   "subject": 10,
+   "file": "realworld_p010_standing_1_wimusim_params.pkl",
+   "label": 5,
+   "n_frames": 18699,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 27.563236236572266,
+   "seg_speed_p90_dps": 60.87646157400949,
+   "per_sensor_speed_med_dps": {
+    "LHD": 24.78409767150879,
+    "WST": 20.351818084716797,
+    "LCH": 21.59452247619629,
+    "LUA": 25.950389862060547,
+    "LLA": 30.974475860595703,
+    "LTH": 30.917564392089844,
+    "LSH": 38.369781494140625
+   },
+   "amplitude_deg": 1.894351851940155,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 0.8721795678138733,
+    "L_SHOULDER": 1.9200330972671509,
+    "L_ELBOW": 2.042849540710449,
+    "L_HIP": 1.702888011932373,
+    "L_KNEE": 2.9338090419769287
+   },
+   "median_angle_deg": {
+    "PELVIS": 1.8675312995910645,
+    "L_SHOULDER": 54.87421798706055,
+    "L_ELBOW": 30.1370849609375,
+    "L_HIP": 10.647307395935059,
+    "L_KNEE": 12.416915893554688
+   }
+  },
+  {
+   "subject": 10,
+   "file": "realworld_p010_walking_1_wimusim_params.pkl",
+   "label": 0,
+   "n_frames": 18515,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 121.74830627441406,
+   "seg_speed_p90_dps": 217.95145863124304,
+   "per_sensor_speed_med_dps": {
+    "LHD": 73.04402923583984,
+    "WST": 71.469482421875,
+    "LCH": 63.16017150878906,
+    "LUA": 84.57111358642578,
+    "LLA": 134.86878967285156,
+    "LTH": 186.64642333984375,
+    "LSH": 238.47811889648438
+   },
+   "amplitude_deg": 5.468395948410034,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.427745819091797,
+    "L_SHOULDER": 3.578359365463257,
+    "L_ELBOW": 9.645896911621094,
+    "L_HIP": 5.989382266998291,
+    "L_KNEE": 5.700595378875732
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.069359302520752,
+    "L_SHOULDER": 45.99384307861328,
+    "L_ELBOW": 29.54783058166504,
+    "L_HIP": 23.49161720275879,
+    "L_KNEE": 66.75133514404297
+   }
+  },
+  {
+   "subject": 11,
+   "file": "realworld_p011_climbingdown_1_wimusim_params.pkl",
+   "label": 3,
+   "n_frames": 14732,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 150.60873413085938,
+   "seg_speed_p90_dps": 290.74879455566406,
+   "per_sensor_speed_med_dps": {
+    "LHD": 115.13859558105469,
+    "WST": 89.32322692871094,
+    "LCH": 87.66738891601562,
+    "LUA": 125.44133758544922,
+    "LLA": 173.3035125732422,
+    "LTH": 192.50721740722656,
+    "LSH": 270.87982177734375
+   },
+   "amplitude_deg": 13.660465049743653,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 8.103508949279785,
+    "L_SHOULDER": 10.48162841796875,
+    "L_ELBOW": 25.16571044921875,
+    "L_HIP": 13.343589782714844,
+    "L_KNEE": 11.207887649536133
+   },
+   "median_angle_deg": {
+    "PELVIS": 6.379660606384277,
+    "L_SHOULDER": 55.53441619873047,
+    "L_ELBOW": 35.906272888183594,
+    "L_HIP": 40.66571044921875,
+    "L_KNEE": 80.531982421875
+   }
+  },
+  {
+   "subject": 11,
+   "file": "realworld_p011_climbingup_1_wimusim_params.pkl",
+   "label": 6,
+   "n_frames": 18414,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 172.96615600585938,
+   "seg_speed_p90_dps": 347.42405395507814,
+   "per_sensor_speed_med_dps": {
+    "LHD": 125.27272033691406,
+    "WST": 98.24014282226562,
+    "LCH": 107.55847930908203,
+    "LUA": 224.6227569580078,
+    "LLA": 232.46043395996094,
+    "LTH": 179.69595336914062,
+    "LSH": 242.91258239746094
+   },
+   "amplitude_deg": 16.183115577697755,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 7.531342506408691,
+    "L_SHOULDER": 13.833396911621094,
+    "L_ELBOW": 21.31673240661621,
+    "L_HIP": 16.802583694458008,
+    "L_KNEE": 21.431522369384766
+   },
+   "median_angle_deg": {
+    "PELVIS": 9.517440795898438,
+    "L_SHOULDER": 57.46227264404297,
+    "L_ELBOW": 44.477684020996094,
+    "L_HIP": 32.73863220214844,
+    "L_KNEE": 45.071537017822266
+   }
+  },
+  {
+   "subject": 11,
+   "file": "realworld_p011_jumping_1_wimusim_params.pkl",
+   "label": 7,
+   "n_frames": 2927,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 183.92190551757812,
+   "seg_speed_p90_dps": 361.75647626604353,
+   "per_sensor_speed_med_dps": {
+    "LHD": 131.3755340576172,
+    "WST": 137.39974975585938,
+    "LCH": 146.77236938476562,
+    "LUA": 190.40896606445312,
+    "LLA": 224.67132568359375,
+    "LTH": 213.38824462890625,
+    "LSH": 243.43728637695312
+   },
+   "amplitude_deg": 8.11312756538391,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.13105845451355,
+    "L_SHOULDER": 6.065045356750488,
+    "L_ELBOW": 20.291126251220703,
+    "L_HIP": 4.6120195388793945,
+    "L_KNEE": 6.46638822555542
+   },
+   "median_angle_deg": {
+    "PELVIS": 5.8132734298706055,
+    "L_SHOULDER": 56.390830993652344,
+    "L_ELBOW": 37.87831497192383,
+    "L_HIP": 8.90464973449707,
+    "L_KNEE": 18.43696403503418
+   }
+  },
+  {
+   "subject": 11,
+   "file": "realworld_p011_lying_1_wimusim_params.pkl",
+   "label": 2,
+   "n_frames": 19052,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 42.10002899169922,
+   "seg_speed_p90_dps": 92.08746882847377,
+   "per_sensor_speed_med_dps": {
+    "LHD": 32.70027542114258,
+    "WST": 32.635589599609375,
+    "LCH": 32.87215805053711,
+    "LUA": 46.062198638916016,
+    "LLA": 50.72046661376953,
+    "LTH": 44.506614685058594,
+    "LSH": 55.2028923034668
+   },
+   "amplitude_deg": 7.714075946807862,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 4.018217086791992,
+    "L_SHOULDER": 5.388566970825195,
+    "L_ELBOW": 11.427656173706055,
+    "L_HIP": 5.184540271759033,
+    "L_KNEE": 12.551399230957031
+   },
+   "median_angle_deg": {
+    "PELVIS": 8.597360610961914,
+    "L_SHOULDER": 70.96295928955078,
+    "L_ELBOW": 103.54649353027344,
+    "L_HIP": 46.223609924316406,
+    "L_KNEE": 23.424917221069336
+   }
+  },
+  {
+   "subject": 11,
+   "file": "realworld_p011_running_1_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 18464,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 171.2953338623047,
+   "seg_speed_p90_dps": 310.4538229806082,
+   "per_sensor_speed_med_dps": {
+    "LHD": 144.78823852539062,
+    "WST": 136.6670379638672,
+    "LCH": 143.8753204345703,
+    "LUA": 159.66555786132812,
+    "LLA": 155.7107391357422,
+    "LTH": 205.14804077148438,
+    "LSH": 253.21246337890625
+   },
+   "amplitude_deg": 8.663296937942505,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.9662539958953857,
+    "L_SHOULDER": 9.008333206176758,
+    "L_ELBOW": 11.740854263305664,
+    "L_HIP": 7.206042766571045,
+    "L_KNEE": 12.395000457763672
+   },
+   "median_angle_deg": {
+    "PELVIS": 7.372854232788086,
+    "L_SHOULDER": 48.08522033691406,
+    "L_ELBOW": 96.098388671875,
+    "L_HIP": 26.705936431884766,
+    "L_KNEE": 55.57396697998047
+   }
+  },
+  {
+   "subject": 11,
+   "file": "realworld_p011_sitting_1_wimusim_params.pkl",
+   "label": 1,
+   "n_frames": 18519,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 44.93418502807617,
+   "seg_speed_p90_dps": 101.75717500959124,
+   "per_sensor_speed_med_dps": {
+    "LHD": 40.95398712158203,
+    "WST": 33.885154724121094,
+    "LCH": 36.68028259277344,
+    "LUA": 55.84990692138672,
+    "LLA": 58.87104415893555,
+    "LTH": 40.85064697265625,
+    "LSH": 47.44831085205078
+   },
+   "amplitude_deg": 8.84388108253479,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.072068691253662,
+    "L_SHOULDER": 3.809523344039917,
+    "L_ELBOW": 17.69931411743164,
+    "L_HIP": 8.325114250183105,
+    "L_KNEE": 11.313385009765625
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.565065860748291,
+    "L_SHOULDER": 61.014957427978516,
+    "L_ELBOW": 41.926368713378906,
+    "L_HIP": 52.88670349121094,
+    "L_KNEE": 69.66007232666016
+   }
+  },
+  {
+   "subject": 11,
+   "file": "realworld_p011_standing_1_wimusim_params.pkl",
+   "label": 5,
+   "n_frames": 18485,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 43.21080780029297,
+   "seg_speed_p90_dps": 92.22807715279716,
+   "per_sensor_speed_med_dps": {
+    "LHD": 42.697147369384766,
+    "WST": 34.421417236328125,
+    "LCH": 38.479774475097656,
+    "LUA": 48.90321731567383,
+    "LLA": 55.65406036376953,
+    "LTH": 38.64418411254883,
+    "LSH": 43.67583084106445
+   },
+   "amplitude_deg": 6.319403028488159,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.160343885421753,
+    "L_SHOULDER": 5.7100138664245605,
+    "L_ELBOW": 13.762981414794922,
+    "L_HIP": 2.995004177093506,
+    "L_KNEE": 5.968671798706055
+   },
+   "median_angle_deg": {
+    "PELVIS": 5.875713348388672,
+    "L_SHOULDER": 47.517879486083984,
+    "L_ELBOW": 57.670249938964844,
+    "L_HIP": 12.95245361328125,
+    "L_KNEE": 12.625439643859863
+   }
+  },
+  {
+   "subject": 11,
+   "file": "realworld_p011_walking_1_wimusim_params.pkl",
+   "label": 0,
+   "n_frames": 19360,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 136.56283569335938,
+   "seg_speed_p90_dps": 272.6796373639788,
+   "per_sensor_speed_med_dps": {
+    "LHD": 77.36247253417969,
+    "WST": 76.0120849609375,
+    "LCH": 65.25032043457031,
+    "LUA": 97.86652374267578,
+    "LLA": 133.96981811523438,
+    "LTH": 171.28707885742188,
+    "LSH": 334.1915283203125
+   },
+   "amplitude_deg": 11.353189849853516,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.6818008422851562,
+    "L_SHOULDER": 4.3754401206970215,
+    "L_ELBOW": 34.27195739746094,
+    "L_HIP": 5.067677974700928,
+    "L_KNEE": 10.369072914123535
+   },
+   "median_angle_deg": {
+    "PELVIS": 5.338918685913086,
+    "L_SHOULDER": 52.71179962158203,
+    "L_ELBOW": 28.646141052246094,
+    "L_HIP": 17.64206314086914,
+    "L_KNEE": 46.79615783691406
+   }
+  },
+  {
+   "subject": 12,
+   "file": "realworld_p012_climbingdown_1_wimusim_params.pkl",
+   "label": 3,
+   "n_frames": 13898,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 190.60830688476562,
+   "seg_speed_p90_dps": 363.4463396344866,
+   "per_sensor_speed_med_dps": {
+    "LHD": 130.86236572265625,
+    "WST": 102.75475311279297,
+    "LCH": 103.40406036376953,
+    "LUA": 146.97146606445312,
+    "LLA": 217.0417022705078,
+    "LTH": 225.5028533935547,
+    "LSH": 407.7209167480469
+   },
+   "amplitude_deg": 13.991739654541016,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 7.753138542175293,
+    "L_SHOULDER": 10.66116714477539,
+    "L_ELBOW": 26.300039291381836,
+    "L_HIP": 9.404464721679688,
+    "L_KNEE": 15.839888572692871
+   },
+   "median_angle_deg": {
+    "PELVIS": 6.849353790283203,
+    "L_SHOULDER": 55.484188079833984,
+    "L_ELBOW": 31.491960525512695,
+    "L_HIP": 37.524322509765625,
+    "L_KNEE": 69.46800994873047
+   }
+  },
+  {
+   "subject": 12,
+   "file": "realworld_p012_climbingup_1_wimusim_params.pkl",
+   "label": 6,
+   "n_frames": 16650,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 132.2401123046875,
+   "seg_speed_p90_dps": 253.67773393903462,
+   "per_sensor_speed_med_dps": {
+    "LHD": 96.72245025634766,
+    "WST": 82.50074005126953,
+    "LCH": 80.5652847290039,
+    "LUA": 111.24845886230469,
+    "LLA": 163.12355041503906,
+    "LTH": 149.1889190673828,
+    "LSH": 242.33145141601562
+   },
+   "amplitude_deg": 13.232865905761718,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 5.9066667556762695,
+    "L_SHOULDER": 8.921794891357422,
+    "L_ELBOW": 27.218265533447266,
+    "L_HIP": 10.470043182373047,
+    "L_KNEE": 13.64755916595459
+   },
+   "median_angle_deg": {
+    "PELVIS": 7.577136993408203,
+    "L_SHOULDER": 46.627525329589844,
+    "L_ELBOW": 31.407283782958984,
+    "L_HIP": 24.762941360473633,
+    "L_KNEE": 46.11943435668945
+   }
+  },
+  {
+   "subject": 12,
+   "file": "realworld_p012_jumping_1_wimusim_params.pkl",
+   "label": 7,
+   "n_frames": 2946,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 251.7611846923828,
+   "seg_speed_p90_dps": 515.3463126046316,
+   "per_sensor_speed_med_dps": {
+    "LHD": 164.11410522460938,
+    "WST": 167.89218139648438,
+    "LCH": 190.1608428955078,
+    "LUA": 258.3697204589844,
+    "LLA": 263.44757080078125,
+    "LTH": 273.4009704589844,
+    "LSH": 444.94287109375
+   },
+   "amplitude_deg": 13.481305265426636,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.6303226947784424,
+    "L_SHOULDER": 7.602865219116211,
+    "L_ELBOW": 42.681549072265625,
+    "L_HIP": 4.928837299346924,
+    "L_KNEE": 8.562952041625977
+   },
+   "median_angle_deg": {
+    "PELVIS": 6.337201118469238,
+    "L_SHOULDER": 59.175445556640625,
+    "L_ELBOW": 32.496829986572266,
+    "L_HIP": 14.679336547851562,
+    "L_KNEE": 24.425533294677734
+   }
+  },
+  {
+   "subject": 12,
+   "file": "realworld_p012_lying_1_wimusim_params.pkl",
+   "label": 2,
+   "n_frames": 18518,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 37.19341278076172,
+   "seg_speed_p90_dps": 73.54787554059713,
+   "per_sensor_speed_med_dps": {
+    "LHD": 38.31466293334961,
+    "WST": 31.26872444152832,
+    "LCH": 29.91004753112793,
+    "LUA": 42.415748596191406,
+    "LLA": 40.91096115112305,
+    "LTH": 35.568782806396484,
+    "LSH": 41.964942932128906
+   },
+   "amplitude_deg": 7.009116363525391,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 5.93194055557251,
+    "L_SHOULDER": 12.236891746520996,
+    "L_ELBOW": 5.275481700897217,
+    "L_HIP": 6.1742777824401855,
+    "L_KNEE": 5.426990032196045
+   },
+   "median_angle_deg": {
+    "PELVIS": 37.744503021240234,
+    "L_SHOULDER": 88.08135223388672,
+    "L_ELBOW": 76.36244201660156,
+    "L_HIP": 21.247371673583984,
+    "L_KNEE": 25.216373443603516
+   }
+  },
+  {
+   "subject": 12,
+   "file": "realworld_p012_running_1_wimusim_params.pkl",
+   "label": 4,
+   "n_frames": 18369,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 225.0528106689453,
+   "seg_speed_p90_dps": 392.6394448416573,
+   "per_sensor_speed_med_dps": {
+    "LHD": 143.94140625,
+    "WST": 160.90093994140625,
+    "LCH": 160.94692993164062,
+    "LUA": 232.95721435546875,
+    "LLA": 293.9442138671875,
+    "LTH": 255.71029663085938,
+    "LSH": 326.96856689453125
+   },
+   "amplitude_deg": 8.051967906951905,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.331939697265625,
+    "L_SHOULDER": 9.587871551513672,
+    "L_ELBOW": 8.987847328186035,
+    "L_HIP": 7.774549961090088,
+    "L_KNEE": 10.577630996704102
+   },
+   "median_angle_deg": {
+    "PELVIS": 6.8963422775268555,
+    "L_SHOULDER": 49.95185470581055,
+    "L_ELBOW": 102.70276641845703,
+    "L_HIP": 21.305980682373047,
+    "L_KNEE": 55.37403106689453
+   }
+  },
+  {
+   "subject": 12,
+   "file": "realworld_p012_sitting_1_wimusim_params.pkl",
+   "label": 1,
+   "n_frames": 18652,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 39.66420364379883,
+   "seg_speed_p90_dps": 82.03485107421875,
+   "per_sensor_speed_med_dps": {
+    "LHD": 28.412370681762695,
+    "WST": 29.02557373046875,
+    "LCH": 28.1883544921875,
+    "LUA": 52.68248748779297,
+    "LLA": 64.57748413085938,
+    "LTH": 34.44187545776367,
+    "LSH": 40.32128143310547
+   },
+   "amplitude_deg": 7.211429595947266,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 2.589050531387329,
+    "L_SHOULDER": 4.079475402832031,
+    "L_ELBOW": 17.295080184936523,
+    "L_HIP": 2.550483465194702,
+    "L_KNEE": 9.543058395385742
+   },
+   "median_angle_deg": {
+    "PELVIS": 3.014986991882324,
+    "L_SHOULDER": 78.26358032226562,
+    "L_ELBOW": 45.878604888916016,
+    "L_HIP": 41.61463165283203,
+    "L_KNEE": 78.86949157714844
+   }
+  },
+  {
+   "subject": 12,
+   "file": "realworld_p012_standing_1_wimusim_params.pkl",
+   "label": 5,
+   "n_frames": 18464,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 39.88684844970703,
+   "seg_speed_p90_dps": 85.41953909737722,
+   "per_sensor_speed_med_dps": {
+    "LHD": 41.779884338378906,
+    "WST": 26.24728775024414,
+    "LCH": 32.222869873046875,
+    "LUA": 48.023826599121094,
+    "LLA": 69.64739227294922,
+    "LTH": 26.98828887939453,
+    "LSH": 34.298404693603516
+   },
+   "amplitude_deg": 5.60331711769104,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 1.893186330795288,
+    "L_SHOULDER": 7.189016819000244,
+    "L_ELBOW": 12.20588207244873,
+    "L_HIP": 2.961317300796509,
+    "L_KNEE": 3.7671830654144287
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.913355827331543,
+    "L_SHOULDER": 55.59178924560547,
+    "L_ELBOW": 28.39239501953125,
+    "L_HIP": 15.354034423828125,
+    "L_KNEE": 6.925287246704102
+   }
+  },
+  {
+   "subject": 12,
+   "file": "realworld_p012_walking_1_wimusim_params.pkl",
+   "label": 0,
+   "n_frames": 18656,
+   "sample_rate": 30,
+   "seg_speed_med_dps": 146.25930786132812,
+   "seg_speed_p90_dps": 263.77308066231865,
+   "per_sensor_speed_med_dps": {
+    "LHD": 72.83154296875,
+    "WST": 76.20646667480469,
+    "LCH": 66.71300506591797,
+    "LUA": 101.17247772216797,
+    "LLA": 148.85794067382812,
+    "LTH": 183.21470642089844,
+    "LSH": 374.8190612792969
+   },
+   "amplitude_deg": 9.407601690292358,
+   "per_joint_amplitude_deg": {
+    "PELVIS": 3.0293803215026855,
+    "L_SHOULDER": 3.4621379375457764,
+    "L_ELBOW": 17.84187126159668,
+    "L_HIP": 7.634827136993408,
+    "L_KNEE": 15.069791793823242
+   },
+   "median_angle_deg": {
+    "PELVIS": 4.226044654846191,
+    "L_SHOULDER": 52.620262145996094,
+    "L_ELBOW": 17.39175033569336,
+    "L_HIP": 21.88729476928711,
+    "L_KNEE": 50.680816650390625
+   }
+  }
+ ]
+}

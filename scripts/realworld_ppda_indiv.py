@@ -261,7 +261,7 @@ def get_config():
     # parser.add_argument(
     #     "--path_processed",
     #     type=str,
-    #     default="../data/realworld/",
+    #     default="./data/realworld/",
     #     help="Path to processed data",
     # )
     parser.add_argument("--lazy_load", action="store_false", help="Enable lazy loading")
@@ -410,7 +410,7 @@ def get_config():
     parser.add_argument(
         "--wimusim_params_path",
         type=str,
-        default=f"../data/realworld/wimusim_params/",
+        default=f"./data/realworld/wimusim_params/",
         help="Path to WIMUSim parameters",
     )
 
@@ -432,7 +432,16 @@ def get_config():
     parser.add_argument(
         "--scale_translation", action="store_true", help="Scale translation"
     )
+    parser.add_argument(
+        "--activity_params",
+        type=str,
+        default=None,
+        help="JSON {activity_name: {mu, sigma, low, high}} for activity-specific, truncated MagnitudeScaling "
+        "(e.g. llm_aug/round1/params_clamped.json). Requires --magscale.",
+    )
     args = parser.parse_args()
+    if args.activity_params and not args.magscale:
+        parser.error("--activity_params requires --magscale")
 
     # Convert args into a config dictionary similar to your current setup
     config = {
@@ -477,6 +486,14 @@ def get_config():
             "sigma": args.magscale_sigma,
             "mean_center": args.magscale_mean_center,
         }
+        if args.activity_params:
+            from llm_aug.common import CLASSES  # label index order of REALWORLD
+
+            with open(args.activity_params) as f:
+                named = json.load(f)
+            config["aug_config"]["magscale"]["activity_params"] = {
+                CLASSES.index(name): named[name] for name in CLASSES
+            }
 
     if args.timescale:
         config["aug_config"]["timescale"] = {
@@ -520,7 +537,7 @@ if __name__ == "__main__":
     load_dotenv()
     # Use the fixed param for this experiment
     config = get_config()
-    config["path_processed"] = f"../data/{config['dataset_name']}"
+    config["path_processed"] = f"./data/{config['dataset_name']}"
     WANDB_PROJECT = f"simuaug_{config['dataset_name']}"
     WANDB_ENTITY = os.environ.get("WANDB_ENTITY", "SPECIFY_YOUR_WANDB_ENTITY")
     randint = random.randint(0, 1000)
@@ -645,6 +662,7 @@ if __name__ == "__main__":
                 "L_KNEE",
             ],
             mean_center=config["aug_config"]["magscale"]["mean_center"],
+            activity_params=config["aug_config"]["magscale"].get("activity_params"),
         )
         sub_policies = [[identity], [magscale]]
         a_subpolicies = torch.tensor(

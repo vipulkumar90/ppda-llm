@@ -1,0 +1,58 @@
+{
+ "walking": {
+  "mu": 1.0,
+  "sigma": 0.15,
+  "low": 0.8,
+  "high": 1.15,
+  "why": "Covers between-person variability (CV 0.18) but caps upscaling so walking doesn't look like stair climbing, its main confusion."
+ },
+ "sitting": {
+  "mu": 1.0,
+  "sigma": 0.15,
+  "low": 0.9,
+  "high": 1.2,
+  "why": "Limits downscaling, which straightens hips and knees toward a standing posture, its only confusion."
+ },
+ "lying": {
+  "mu": 1.0,
+  "sigma": 0.1,
+  "low": 0.9,
+  "high": 1.1,
+  "why": "Already near perfect and its large posture angles become implausible if scaled much, so the range is tight."
+ },
+ "climbing_down": {
+  "mu": 1.05,
+  "sigma": 0.1,
+  "low": 0.95,
+  "high": 1.2,
+  "why": "Low natural variability; bounds lean upward because scaled-down descents look like walking while keeping the stair label."
+ },
+ "running": {
+  "mu": 1.0,
+  "sigma": 0.2,
+  "low": 0.8,
+  "high": 1.3,
+  "why": "Near-perfect class with high between-person variability (CV 0.24), so the default spread is safe within plausible bounds."
+ },
+ "standing": {
+  "mu": 1.0,
+  "sigma": 0.2,
+  "low": 0.7,
+  "high": 1.3,
+  "why": "Joint angles are close to zero, so scaling mainly adds noise robustness without changing posture class."
+ },
+ "climbing_up": {
+  "mu": 1.05,
+  "sigma": 0.1,
+  "low": 0.95,
+  "high": 1.2,
+  "why": "Lowest variability (CV 0.10); scaled-down ascents labeled climbing_up likely cause its walking false positives, so downscaling is limited."
+ },
+ "jumping": {
+  "mu": 1.05,
+  "sigma": 0.2,
+  "low": 0.85,
+  "high": 1.3,
+  "why": "Very little data, so it benefits from varied amplitudes, with limited downscaling to avoid standing-like windows."
+ }
+}

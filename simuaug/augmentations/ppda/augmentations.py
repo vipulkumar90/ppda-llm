@@ -78,6 +78,7 @@ class MagnitudeScaling(BaseMagnitudeScaling):
         mean_center: bool = True,
         scale_translation: bool = False,
         device: torch.device = None,
+        activity_params: dict = None,
     ):
         """
         Define the parameters used for scaling the data.
@@ -89,11 +90,24 @@ class MagnitudeScaling(BaseMagnitudeScaling):
         self.joint_names = joint_names
         self.mean_center = mean_center
         self.scale_translation = scale_translation
+        # Optional {label_index: {"mu", "sigma", "low", "high"}}. When set and apply_augmentation receives the
+        # activity, factors come from Normal(mu, sigma) truncated to [low, high] for that activity instead of
+        # the global Normal(mu, exp(log_sigma)).
+        self.activity_params = activity_params
+
+    def sample_truncated_factors(self, batch_size: int, p: dict) -> torch.Tensor:
+        """Draw batch_size factors from Normal(p["mu"], p["sigma"]) truncated to [p["low"], p["high"]]."""
+        if p["sigma"] == 0:
+            return torch.full((batch_size,), float(p["mu"]), device=self.device)
+        return torch.nn.init.trunc_normal_(
+            torch.empty(batch_size, device=self.device),
+            mean=p["mu"], std=p["sigma"], a=p["low"], b=p["high"],
+        )
 
     def __str__(self):
         return f"MagnitudeScaling(mu={self.mu}, sigma={torch.exp(self.log_sigma).item()}, joint_names={self.joint_names}, zero_center={self.mean_center}, scale_translation={self.scale_translation})"
 
-    def apply_augmentation(self, D: WIMUSim.Dynamics):
+    def apply_augmentation(self, D: WIMUSim.Dynamics, activity: int = None):
         """
         Apply scaling to specified columns of a (N, T, C) dataset.
 
@@ -106,7 +120,11 @@ class MagnitudeScaling(BaseMagnitudeScaling):
         - Scaled data with the same shape as the input.
         """
 
-        scale_factor = self.sample_scaling_factors(D.batch_size)
+        if self.activity_params is not None and activity is not None:
+            scale_factor = self.sample_truncated_factors(D.batch_size, self.activity_params[activity])
+        else:
+            scale_factor = self.sample_scaling_factors(D.batch_size)
+        self.last_scale_factor = scale_factor  # kept for inspection/tests only
 
         if self.scale_translation:
             D.translation["XYZ"] = D.translation["XYZ"] * scale_factor[:, None, None]

@@ -1,0 +1,50 @@
+{
+ "walking": {
+  "mu": 1.0,
+  "sigma": 0.2,
+  "low": 0.8,
+  "high": 1.2
+ },
+ "sitting": {
+  "mu": 1.0,
+  "sigma": 0.15,
+  "low": 0.9,
+  "high": 1.2
+ },
+ "lying": {
+  "mu": 1.0,
+  "sigma": 0.1,
+  "low": 0.9,
+  "high": 1.1
+ },
+ "climbing_down": {
+  "mu": 1.05,
+  "sigma": 0.1,
+  "low": 1.0,
+  "high": 1.2
+ },
+ "running": {
+  "mu": 1.0,
+  "sigma": 0.2,
+  "low": 0.8,
+  "high": 1.3
+ },
+ "standing": {
+  "mu": 1.0,
+  "sigma": 0.25,
+  "low": 0.65,
+  "high": 1.35
+ },
+ "climbing_up": {
+  "mu": 1.05,
+  "sigma": 0.1,
+  "low": 0.95,
+  "high": 1.2
+ },
+ "jumping": {
+  "mu": 1.05,
+  "sigma": 0.2,
+  "low": 0.85,
+  "high": 1.3
+ }
+}

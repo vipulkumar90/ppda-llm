@@ -206,22 +206,13 @@ class PPDADataLoader(DataLoader):
                     scale_factor: float = augmentor.sample_scaling_factor()
                     T_orig = X_d.shape[2]  # T is the time dimension (N, J, T, C)
                     if scale_factor > 1.0:
-                        # TODO: Make this faster.
-                        idx = torch.clamp(idx, 0, X_d.shape[0] - 1)
-                        # Re-fetch data with the scaled window size
-                        # Loading the entire dataset is faster than loading one by one with randomized indices
-                        # X_d = torch.stack(
-                        #     [
-                        #         wimusim_dataset.__getitem__(i, scale=1.1)[0]
-                        #         for i in idx
-                        #     ]
-                        # )
+                        # Fetch longer motion windows using their dataset-wide indices.
                         X_d = torch.stack(
                             [
-                                self.dataset.__getitem__(i, scale=scale_factor)[0]
-                                for i in range(self.dataset.__len__())
+                                self.dataset.__getitem__(int(i), scale=scale_factor)[0]
+                                for i in idx
                             ]
-                        )[idx]
+                        )
                     # Apply time scaling if needed
                     X_d = augmentor.apply_augmentation(X=X_d, T_orig=T_orig)
                 elif isinstance(augmentor, ppda.TimeWarping):
@@ -271,7 +262,9 @@ class PPDADataLoader(DataLoader):
                 # for augmentor in self.aug_planner.current_subpolicy:
                 for augmentor in self.aug_planner.current_subpolicy:
                     if isinstance(augmentor, ppda.MagnitudeScaling):
-                        D = augmentor.apply_augmentation(D=D)
+                        # One list_id = one recording = one activity, so the first label is the group's activity
+                        # (used only when activity-specific MagnitudeScaling parameters are configured).
+                        D = augmentor.apply_augmentation(D=D, activity=int(y_sbj.reshape(-1)[0]))
 
                 if self.wimusim_env is None:
                     self.wimusim_env = wimusim.WIMUSim(B, D, P, H, device=self.device)

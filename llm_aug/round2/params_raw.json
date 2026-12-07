@@ -1,0 +1,58 @@
+{
+ "walking": {
+  "mu": 1.0,
+  "sigma": 0.2,
+  "low": 0.8,
+  "high": 1.2,
+  "why": "Walking windows are lost to climbing_down, so walking's own data now reaches alpha 1.2, which is still short of stair knee and hip posture."
+ },
+ "sitting": {
+  "mu": 1.0,
+  "sigma": 0.15,
+  "low": 0.9,
+  "high": 1.2,
+  "why": "F1 is 0.95 and alpha below 0.9 would pull hip and knee posture toward standing, so this is unchanged."
+ },
+ "lying": {
+  "mu": 1.0,
+  "sigma": 0.1,
+  "low": 0.9,
+  "high": 1.1,
+  "why": "F1 is 0.99, so there is nothing to gain; unchanged."
+ },
+ "climbing_down": {
+  "mu": 1.05,
+  "sigma": 0.1,
+  "low": 1.0,
+  "high": 1.2,
+  "why": "Alpha below 1 shrinks the 83 degree knee and 38 degree hip toward walking and it varies little between people, so only scale upward."
+ },
+ "running": {
+  "mu": 1.0,
+  "sigma": 0.2,
+  "low": 0.8,
+  "high": 1.3,
+  "why": "F1 is 0.99 and it is well separated from other classes; unchanged."
+ },
+ "standing": {
+  "mu": 1.0,
+  "sigma": 0.25,
+  "low": 0.65,
+  "high": 1.35,
+  "why": "Highest between-person variability (CV 0.62), and its small lower-body angles barely change under scaling, so a slightly wider range is safe."
+ },
+ "climbing_up": {
+  "mu": 1.05,
+  "sigma": 0.1,
+  "low": 0.95,
+  "high": 1.2,
+  "why": "Recall is 0.95 and neither scaling direction clearly moves it away from walking, so this is unchanged."
+ },
+ "jumping": {
+  "mu": 1.05,
+  "sigma": 0.2,
+  "low": 0.85,
+  "high": 1.3,
+  "why": "F1 is 0.98; unchanged."
+ }
+}

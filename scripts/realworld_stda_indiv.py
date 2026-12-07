@@ -250,7 +250,7 @@ def get_config():
     # parser.add_argument(
     #     "--path_processed",
     #     type=str,
-    #     default="../data/realworld/",
+    #     default="./data/realworld/",
     #     help="Path to processed data",
     # )
     parser.add_argument("--lazy_load", action="store_false", help="Enable lazy loading")
@@ -467,7 +467,7 @@ if __name__ == "__main__":
     sys.path.append("..")
     config = get_config()
 
-    config["path_processed"] = f"../data/{config['dataset_name']}/"
+    config["path_processed"] = f"./data/{config['dataset_name']}/"
 
     WANDB_PROJECT = f"simuaug_{config['dataset_name']}"
     WANDB_ENTITY = os.environ.get("WANDB_ENTITY", "SPECIFY_YOUR_WANDB_ENTITY")
