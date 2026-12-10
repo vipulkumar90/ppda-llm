@@ -2,7 +2,7 @@
 
 > **About this fork (branch `llm-guided-augmentation`).** This is a fork of [STRCWearlab/PPDA](https://github.com/STRCWearlab/PPDA) by Nobuyuki Oishi, Philip Birch, Daniel Roggen and Paula Lago. All original code belongs to them; the upstream repository does not specify a license. This branch adds an experiment on REALWORLD in which a large language model (Claude Opus 5.5) chooses activity-specific truncated-Gaussian parameters for PPDA magnitude scaling:
 > - `simuaug/augmentations/ppda/augmentations.py`, `simuaug/dataloaders.py`, `scripts/realworld_ppda_indiv.py`: optional `--activity_params` (per-activity truncated Gaussian); default behaviour is unchanged.
-> - `llm_aug/`: motion statistics, prompt builder, parameter validator, the round 1–2 prompts and LLM responses, the strength-matched control, and result tables/figures.
+> - `llm_aug/`: motion statistics, prompt builder, parameter validator, the round 1–2 prompts and LLM responses, Control A (one distribution with round 1's overall mean and spread) and Control B (round 1's settings permuted across activities), the figure scripts (`make_figures.py`, `make_gauss_compare.py`, `paper_results.py`), and result tables/figures. Note: the round-1 prompt says the test split has 2 subjects; it has 3 (13 to 15).
 > - `run_all.sh`, `eval_cm.py`, `make_cm.py`: runs and evaluation (`eval_cm.py --split val|test`).
 >
 > Paper: Vipul Kumar, Elsen Ronando, Haru Kaneko, Sozo Inoue, "Can an LLM Tune Physics-Based IMU Augmentation per Activity? A Controlled Study on the REALWORLD HAR Dataset", SOFT Kyushu 2026 (in preparation). Data, trained models and logs are not included.
