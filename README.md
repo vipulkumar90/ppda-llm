@@ -154,9 +154,9 @@ These augmentations help improve model generalization and reduce the need for la
 
 1. **Clone this repository and WIMUSim repository**  
 ```bash
-git clone https://github.com/USERNAME/PPDA.git
+git clone https://github.com/vipulkumar90/ppda-llm.git
 git clone https://github.com/STRCWearlab/WIMUSim.git
-cd PPDA
+cd ppda-llm
 ```
 
 2. Install dependencies
