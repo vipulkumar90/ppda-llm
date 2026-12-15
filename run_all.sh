@@ -94,6 +94,8 @@ if [[ "$METHOD" == "ppda" || "$METHOD" == "both" ]]; then
   run "ppda_magscale_llm_r2$S" realworld_ppda_indiv.py none "${C[@]}" --magscale --magscale_sigma 0.2 --activity_params "$REPO/llm_aug/round2/params_clamped.json"
   # Control A: one strength-matched truncated setting for all activities (see docs/llm_aug/LLM_AUGMENTATION_PLAN.md, Attribution).
   run "ppda_magscale_ctrlA$S" realworld_ppda_indiv.py none "${C[@]}" --magscale --magscale_sigma 0.2 --activity_params "$REPO/llm_aug/controls/A_strength_matched.json"
+  # Control B: round-1 LLM settings cyclically shifted by one activity in label order (Attribution rung B).
+  run "ppda_magscale_ctrlB$S" realworld_ppda_indiv.py none "${C[@]}" --magscale --magscale_sigma 0.2 --activity_params "$REPO/llm_aug/controls/B_permuted_r1.json"
 fi
 
 # ---------- Sec. IV-C: combined augmentation, all subjects (very slow; opt-in) ----------
