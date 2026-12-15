@@ -3,9 +3,8 @@
     python llm_aug/make_figures.py
 
 Writes llm_aug/figures/fig<N>_<name>.png (300 dpi) and .pdf. Reads only the CSVs: no training, no evaluation.
-Colours: categorical slots 1-4 of the dataviz reference palette in fixed order (checked with its validator;
-contrast WARN is relieved by axis/legend labels and the tables in docs/llm_aug/LLM_AUG_REPORT.md). Grey = no augmentation;
-light grey + hatching = author PPDA methods with a single seed.
+Colours: fixed categorical reference palette; labels and tables supplement colour.
+Grey = no augmentation; light grey = author PPDA reference methods. All arms have three seeds.
 """
 import os, sys
 import numpy as np, pandas as pd
@@ -24,13 +23,15 @@ DATA, OUT = f"{HERE}/report_data", f"{HERE}/figures"
 INK, INK2, GRID = "#191919", "#666666", "#e7e7e7"
 BLUE, ORANGE, AQUA, YELLOW, MAGENTA = "#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac"
 ORDER = ["Baseline", "PPDA MagScale (global)", "LLM round 1", "LLM round 2", "Control A",
-         "PPDA MagWarp", "PPDA TimeScale", "PPDA TimeWarp", "PPDA Noise+Bias"]
+         "PPDA MagWarp", "PPDA TimeScale", "PPDA TimeWarp", "PPDA Noise+Bias",
+         "Control B", "Sensor placement"]
 COLOR = {"Baseline": "#9c9c9c", "PPDA MagScale (global)": BLUE, "LLM round 1": ORANGE,
-         "LLM round 2": AQUA, "Control A": YELLOW}
-SINGLE = "#d4d4d4"  # single-seed author PPDA methods
+         "LLM round 2": AQUA, "Control A": YELLOW, "Control B": MAGENTA, "Sensor placement": "#8b6fc0",
+         **dict.fromkeys(["PPDA MagWarp", "PPDA TimeScale", "PPDA TimeWarp", "PPDA Noise+Bias"], "#d4d4d4")}
 SHORT = {"PPDA MagScale (global)": "Global MagScale", "LLM round 1": "LLM r1", "LLM round 2": "LLM r2",
-         "Control A": "Control A", "Baseline": "Baseline", "PPDA MagWarp": "MagWarp¹",
-         "PPDA TimeScale": "TimeScale¹", "PPDA TimeWarp": "TimeWarp¹", "PPDA Noise+Bias": "Noise+Bias¹"}
+         "Control A": "Control A", "Baseline": "Baseline", "PPDA MagWarp": "MagWarp",
+         "PPDA TimeScale": "TimeScale", "PPDA TimeWarp": "TimeWarp", "PPDA Noise+Bias": "Noise+Bias",
+         "Control B": "Control B", "Sensor placement": "Placement + paramix"}
 SEQ = LinearSegmentedColormap.from_list("blue_seq", ["#cce3fd", "#84b9f3", "#338ced", "#1b64be", "#0e3d7e"])
 
 plt.rcParams.update({"font.size": 10, "axes.edgecolor": INK2, "axes.labelcolor": INK, "xtick.color": INK2,
@@ -47,17 +48,14 @@ def save(fig, name):
 
 
 def fig1_macro_f1(m):
-    fig, axes = plt.subplots(1, 2, figsize=(11, 4.2))
+    fig, axes = plt.subplots(1, 2, figsize=(13, 4.5))
     rng = np.random.default_rng(0)
     for ax, split, title in zip(axes, ["val", "test"], ["Validation (2 subjects)", "Test (3 subjects)"]):
         d = m[m.split == split]
         for x, arm in enumerate(ORDER):
             v = d[d.label == arm].f1_macro.values
-            single = len(v) == 1
-            ax.bar(x, v.mean(), width=0.7, color=SINGLE if single else COLOR[arm],
-                   hatch="///" if single else None, edgecolor="white", linewidth=1.5)
-            if not single:
-                ax.errorbar(x, v.mean(), yerr=v.std(ddof=1), color=INK, capsize=3, linewidth=1)
+            ax.bar(x, v.mean(), width=0.7, color=COLOR[arm], edgecolor="white", linewidth=1.5)
+            ax.errorbar(x, v.mean(), yerr=v.std(ddof=1), color=INK, capsize=3, linewidth=1)
             ax.scatter(x + rng.uniform(-0.15, 0.15, len(v)), v, s=14, color=INK, zorder=3)
             ax.text(x, v.max() + 0.6, f"{v.mean():.1f}", ha="center", va="bottom", fontsize=8, color=INK)
         g = d[d.label == "PPDA MagScale (global)"].f1_macro.mean()
@@ -68,14 +66,14 @@ def fig1_macro_f1(m):
         ax.set_title(title, fontsize=10, color=INK, loc="left")
         ax.grid(axis="x", visible=False)
     axes[0].set_ylabel("Macro F1 (%)")
-    fig.text(0.01, -0.14, "Bars = mean, dots = seeds, error bars = sample sd (3 seeds). ¹ single seed (hatched). "
+    fig.text(0.01, -0.14, "Bars = mean, dots = seeds, error bars = sample sd (3 seeds). Placement = rotation + paramix. "
              "Dashed line = global MagScale mean.", fontsize=8, color=INK2)
     save(fig, "fig1_macro_f1")
 
 
 def fig2_paired_diff(m):
-    arms = ["LLM round 1", "LLM round 2", "Control A", "Baseline"]
-    fig, axes = plt.subplots(1, 2, figsize=(10, 3.2), sharey=True)
+    arms = ["LLM round 1", "LLM round 2", "Control A", "Baseline", "Control B", "Sensor placement"]
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4.4), sharey=True)
     for ax, split, title in zip(axes, ["val", "test"], ["Validation", "Test"]):
         t = m[m.split == split].pivot_table(index="label", columns="seed", values="f1_macro")
         ax.axvspan(-2, 2, color="#efefef", zorder=0)
@@ -98,7 +96,7 @@ def fig2_paired_diff(m):
 
 def fig3_per_class(pc):
     acts = ["walking", "climbing_down", "climbing_up", "standing", "sitting", "running", "lying", "jumping"]
-    fig, axes = plt.subplots(1, 2, figsize=(13, 4.4), sharey=True, gridspec_kw={"wspace": 0.05})
+    fig, axes = plt.subplots(1, 2, figsize=(15, 4.8), sharey=True, gridspec_kw={"wspace": 0.05})
     for ax, split, title in zip(axes, ["val", "test"], ["Validation", "Test"]):
         h = pc[pc.split == split].pivot_table(index="activity", columns="label", values="f1_mean").loc[acts, ORDER]
         im = ax.imshow(h.values, cmap=SEQ, vmin=0, vmax=1, aspect="auto")
@@ -115,7 +113,6 @@ def fig3_per_class(pc):
         for s in ax.spines.values():
             s.set_visible(False)
     fig.colorbar(im, ax=axes, shrink=0.8, label="F1 (mean over seeds)")
-    fig.text(0.01, -0.08, "¹ single seed.", fontsize=8, color=INK2)
     save(fig, "fig3_per_class_f1")
 
 
@@ -123,7 +120,7 @@ def fig4_walking(c):
     segs = [("walking", "correct (walking)", BLUE), ("climbing_down", "climbing_down", ORANGE),
             ("climbing_up", "climbing_up", AQUA), ("running", "running", YELLOW),
             ("standing", "standing", MAGENTA), ("other", "other", "#9c9c9c")]
-    fig, axes = plt.subplots(1, 2, figsize=(11, 4), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(12, 4.8), sharey=True)
     for ax, split, title in zip(axes, ["val", "test"], ["Validation", "Test"]):
         d = c[(c.split == split) & (c.true == "walking")].copy()
         d["pred"] = d.pred.where(d.pred.isin([s[0] for s in segs]), "other")
@@ -153,7 +150,7 @@ def trunc_pdf(x, r):
     return truncnorm.pdf(x, a, b, loc=r.mu, scale=r.sigma)
 
 
-POLICY_COLOR = {"PPDA MagScale (global)": BLUE, "LLM round 2": AQUA, "Control A": YELLOW, "LLM round 1": ORANGE}
+POLICY_COLOR = {"PPDA MagScale (global)": BLUE, "LLM round 2": AQUA, "Control A": YELLOW, "Control B": MAGENTA, "LLM round 1": ORANGE}
 # round 1 is drawn last and dashed: where it equals round 2 (5 of 8 activities) both stay visible
 POLICY_STYLE = {"LLM round 1": (0, (3, 2))}
 
@@ -201,9 +198,9 @@ def fig7_val_test(m):
     for arm in ORDER:
         d = t[t.label == arm]
         for _, r in d.iterrows():
-            ax.scatter(r.val, r.test, s=55, marker=marker[int(r.seed)], color=COLOR.get(arm, SINGLE),
-                       edgecolor=INK if arm not in COLOR else "white", linewidth=0.8, zorder=3)
-        ax.scatter([], [], s=55, color=COLOR.get(arm, SINGLE), edgecolor=INK if arm not in COLOR else "white",
+            ax.scatter(r.val, r.test, s=55, marker=marker[int(r.seed)], color=COLOR[arm],
+                       edgecolor=INK if arm.startswith("PPDA ") and arm != "PPDA MagScale (global)" else "white", linewidth=0.8, zorder=3)
+        ax.scatter([], [], s=55, color=COLOR[arm], edgecolor=INK if arm.startswith("PPDA ") and arm != "PPDA MagScale (global)" else "white",
                    label=SHORT[arm].replace("\n", " "))
     for s, mk in marker.items():
         ax.scatter([], [], s=40, marker=mk, color="white", edgecolor=INK, label=f"seed {s}")

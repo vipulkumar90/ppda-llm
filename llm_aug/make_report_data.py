@@ -4,7 +4,7 @@
 
 Reads (no training, no evaluation):
   results_val/preds/*.npz, results/preds/*.npz   predictions written by eval_cm.py (validation / test split)
-  llm_aug/round{1,2}/params_clamped.json, llm_aug/controls/A_strength_matched.json
+  llm_aug/round{1,2}/params_clamped.json, llm_aug/controls/{A_strength_matched,B_permuted_r1}.json
   llm_aug/motion_stats.json
 Writes llm_aug/report_data/:
   macro_f1_per_seed.csv   arm, label, split, seed, f1_macro
@@ -36,9 +36,11 @@ ARMS = {
     "ppda_magscale_llm_r1_e30": "LLM round 1",
     "ppda_magscale_llm_r2_e30": "LLM round 2",
     "ppda_magscale_ctrlA_e30": "Control A",
+    "ppda_magscale_ctrlB_e30": "Control B",
+    "ppda_rotation_e30": "Sensor placement",
 }
 POLICIES = {"LLM round 1": "round1/params_clamped.json", "LLM round 2": "round2/params_clamped.json",
-            "Control A": "controls/A_strength_matched.json"}
+            "Control A": "controls/A_strength_matched.json", "Control B": "controls/B_permuted_r1.json"}
 
 
 def main():
@@ -47,7 +49,11 @@ def main():
     for split, d in [("val", "results_val"), ("test", "results")]:
         for stem, label in ARMS.items():
             files = sorted(glob.glob(f"{REPO}/{d}/preds/DeepConvLSTM_{stem}_*seed*.npz"))
-            assert files, f"missing predictions: {d} {stem}"
+            # Exclude the failed earlier rotation run; every arm now has seeds 1–3.
+            if stem == "ppda_rotation_e30":
+                files = [f for f in files if "_s1-2-3_seed" in f]
+            seeds = [int(f.rsplit("seed", 1)[1].split(".")[0]) for f in files]
+            assert sorted(seeds) == [1, 2, 3], f"missing/duplicate predictions: {d} {stem}: {seeds}"
             f1s, cm = [], 0
             for f in files:
                 z = np.load(f)

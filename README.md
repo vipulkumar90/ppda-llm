@@ -54,13 +54,14 @@ Mean macro F1 over three seeds, plus or minus the sample standard deviation:
 
 ![Macro F1 on validation and test for each configuration, with seed dots](llm_aug/figures/fig1_macro_f1.png)
 
-*Macro F1 on validation (2 subjects) and test (3 subjects). Bars are means, dots are seeds. Hatched grey bars are the original PPDA methods run with a single seed, so they carry no error bar. The dashed line is the shared distribution.*
+*Macro F1 on validation (2 subjects) and test (3 subjects). Bars are means, dots are seeds, error bars are the sample standard deviation; every arm has 3 seeds. Light grey bars are the other original PPDA methods. "Placement + paramix" is the original PPDA sensor-placement augmentation (rotation plus paramix). The dashed line is the shared distribution.*
 
 What the runs show:
 
 - **Shared PPDA helps.** Test macro F1 rose from 65.8 to 74.5. The gain was large on seeds 1 and 3 (+15.7 and +10.7 points) and absent on seed 2 (-0.3).
 - **The LLM did not improve on it.** Both rounds were about 2 points below the shared distribution on test (-1.8 and -1.9), most on seed 3. We counted differences under 2 points as no improvement.
 - **The controls do not settle where the LLM's value, if any, comes from.** Round 1 was 2.3 points above Control A on test, but on two of three seeds, and only 0.6 above on validation. Against Control B it was 0.8 above on validation and 2.3 on test.
+- **Another PPDA method is far stronger.** Sensor placement (rotation plus paramix, original PPDA setting) reaches 90.0 +/- 1.5% test macro F1 and almost removes walking-to-running errors (0 to 2% of walking windows, against 22 to 45% for the shared MagScale on test). The LLM was tested on a weaker augmentation than the best one available, and sensor placement is the planned base arm for a follow-up.
 - **The LLM chose narrow distributions.** The effective spread of alpha per activity was 0.05 to 0.15 in round 1 and 0.05 to 0.18 in round 2, against 0.20 for the shared setting. Effective means stayed between 0.98 and 1.09.
 
 ![Four activities: the LLM's round 1 truncated Gaussian drawn over the shared N(1, 0.2^2)](assets/llm_guided/gauss_compare.png)
@@ -116,7 +117,7 @@ python eval_cm.py --repo . --split test
 python llm_aug/build_prompt.py --round 2 --feedback_tag DeepConvLSTM_ppda_magscale_llm_r1_e30
 ```
 
-Figures: `python llm_aug/make_figures.py` redraws the result figures from `llm_aug/report_data/*.csv` without training. `python llm_aug/make_gauss_compare.py` draws the distribution comparison above.
+Figures: `python llm_aug/make_gauss_compare.py` draws the distribution comparison above from `llm_aug/round1/params_clamped.json`. The result figures in `llm_aug/figures/` are drawn by `llm_aug/make_figures.py` from CSV tables that `llm_aug/make_report_data.py` builds from saved predictions. Predictions, results and those CSVs are not in this repository, so these two scripts run only on a machine that has the trained runs.
 
 Set `WANDB_ENTITY` if you want Weights & Biases logging. `run_all.sh` sets `WANDB_MODE=offline`.
 
